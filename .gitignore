@@ -1,0 +1,12 @@
+/AGENTS.md
+/tasks.md
+/.browsers/
+/.deps/
+/.site-preview/
+/.publish/
+/.same-rules.txt
+/dist/
+/src/source.xlsx
+/src/profile_cache/
+/src/profile_issues.json
+__pycache__/

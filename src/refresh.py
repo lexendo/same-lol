@@ -1,0 +1,52 @@
+"""Build from the official tournament workbook and the available rank snapshots."""
+
+import json
+import shutil
+import subprocess
+import sys
+from argparse import ArgumentParser
+from datetime import datetime, timezone
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from urllib.request import urlopen
+
+
+SOURCE = Path(__file__).resolve().parent
+SHEET_EXPORT = ('https://docs.google.com/spreadsheets/d/'
+                '10jzrkCdAd4QWm_eB0nv8on32KIzzKeo1kA0YkS_4sjg/export?format=xlsx')
+RANK_FILES = ('ranks.json', 'current_ranks.json', 'profile_mapping.json', 'linked_accounts.json')
+MAX_WORKBOOK_BYTES = 10 * 1024 * 1024
+
+
+def build_snapshot(output, local_workbook=None):
+    with TemporaryDirectory(prefix='same-lol-') as directory:
+        stage = Path(directory)
+        workbook = stage / 'source.xlsx'
+        if local_workbook is None:
+            with urlopen(SHEET_EXPORT, timeout=30) as response:
+                data = response.read(MAX_WORKBOOK_BYTES + 1)
+            if len(data) > MAX_WORKBOOK_BYTES or not data.startswith(b'PK\x03\x04'):
+                raise ValueError('The official export did not return a valid XLSX download.')
+            workbook.write_bytes(data)
+            fetched_at = datetime.now(timezone.utc)
+        else:
+            shutil.copyfile(local_workbook, workbook)
+            fetched_at = datetime.fromtimestamp(local_workbook.stat().st_mtime, timezone.utc)
+
+        for name in RANK_FILES:
+            path = SOURCE / name
+            if path.is_file():
+                shutil.copyfile(path, stage / name)
+
+        subprocess.run([sys.executable, '-X', 'utf8', SOURCE / 'parse_rosters.py'], cwd=stage, check=True)
+        snapshot = {'sheet_fetched_at': fetched_at.isoformat(timespec='seconds')}
+        (stage / 'snapshot.json').write_text(json.dumps(snapshot), encoding='utf-8')
+        subprocess.run([sys.executable, SOURCE / 'build.py', '--data-dir', stage, '--output', output], check=True)
+
+
+if __name__ == '__main__':
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument('--output', type=Path, default=SOURCE.parent / 'SAME_LoL_skupiny.html')
+    parser.add_argument('--workbook', type=Path, help='Use a saved export to run the same checks offline.')
+    args = parser.parse_args()
+    build_snapshot(args.output.resolve(), args.workbook)
