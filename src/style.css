@@ -211,6 +211,9 @@ select{width:88px;padding:0 4px;font-size:14px}
 .panel:not(.all) .teams .wins,.panel:not(.all) .teams .losses{width:12%}
 }
 @media(max-width:365px){
+.tabs{flex-wrap:wrap;gap:0 2px}
+.tabs label{padding-inline:2px}
+.tabs label i{margin-right:3px}
 .teams .ranklabel .medal{display:none}
 .teams>thead button{font-size:11px}
 }

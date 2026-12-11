@@ -81,7 +81,7 @@ if __name__ == '__main__':
     remote = args.page.startswith(('http://', 'https://'))
     url = args.page if remote else Path(args.page).resolve().as_uri()
     with sync_playwright() as playwright, playwright.chromium.launch(headless=True) as browser:
-        for width in (1280, 390, 320):
+        for width in (1280, 390, 320, 300):
             page = browser.new_page(offline=not remote)
             check(page, url, width)
             page.close()
