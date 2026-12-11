@@ -113,6 +113,7 @@ h3{font-size:23px}
 .matches{margin-top:20px;scroll-margin-top:65px;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
 .matches summary{padding:14px 16px;cursor:pointer}
 .matches summary span{color:var(--muted);font-size:13px;margin-left:6px}
+.matches table{table-layout:fixed}
 .matches th,.matches td{padding:9px 12px;border-top:1px solid var(--line);overflow-wrap:anywhere}
 .matches th{color:var(--muted);font-size:13px}
 .matches tr>:nth-child(2){width:29%;text-align:center}
@@ -179,7 +180,7 @@ select{width:88px;padding:0 4px;font-size:14px}
 .all .teams>thead .groupcell button:before{content:"Sk.";font-size:12px}
 .teams>thead th:nth-child(4) button{font-size:0}
 .teams>thead th:nth-child(4) button:before{content:"Ø Rank";font-size:12px}
-.teams .ranklabel{font-size:13px;gap:3px}
+.teams .ranklabel{font-size:13px;gap:3px;white-space:normal;overflow-wrap:anywhere}
 .teams .ranklabel small,.expand small{font-size:11px}
 .teams .ranklabel .medal{width:23px;height:23px}
 .teamname{font-size:14px}
@@ -207,8 +208,6 @@ select{width:88px;padding:0 4px;font-size:14px}
 @media(max-width:620px){
 .panel:not(.all) .teams>thead th:nth-child(2){width:39%}
 .panel:not(.all) .teams>thead th:nth-child(4){width:32%}
-.panel:not(.all) .teams{table-layout:auto}
-.panel:not(.all) .line>th{max-width:0}
 .panel:not(.all) .teams .wins,.panel:not(.all) .teams .losses{width:12%}
 }
 @media(max-width:365px){

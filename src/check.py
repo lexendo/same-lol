@@ -51,7 +51,8 @@ def check(page, url, width):
         expect(panel.locator('.roster:visible [data-rank-mode="current"]:visible')).to_have_count(0)
         panel.locator('.match-link').click()
         expect(panel.locator('.matches tbody tr:visible')).to_have_count(codes * (codes - 1) // 2)
-        assert page.evaluate('document.documentElement.scrollWidth') <= width
+        measured = page.evaluate('document.documentElement.scrollWidth')
+        assert measured <= width, f'Skupina {group}: {measured}px v okne {width}px'
 
     page.get_by_text('Aktuálny rank', exact=True).click()
     expect(page.get_by_role('radio', name='Aktuálny rank')).to_be_checked()
