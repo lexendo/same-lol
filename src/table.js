@@ -10,6 +10,7 @@ function rankValue(entry) {
 
 for (const panel of document.querySelectorAll('.panel')) {
   const table = panel.querySelector('.teams');
+  if (!table) continue;
   const overview = panel.id === 'panel-all';
   const entries = Array.from(table.tBodies);
   const search = panel.querySelector('input[type=search]');

@@ -33,9 +33,33 @@ def account_region(url):
     return 'Neurčený'
 
 
+def playoff_matches(sheet):
+    rounds = []
+    for column, title in zip((1, 3, 5, 7, 9), ('Play-in', 'Osemfinále', 'Štvrťfinále', 'Semifinále', 'Finále a 3. miesto')):
+        series = []
+        date, deadline, start_time = '', False, ''
+        for row in range(1, sheet.max_row - 1):
+            name = clean(sheet.cell(row, column).value)
+            if not (name.isdigit() or name in ('FINÁLE', '3. MIESTO')):
+                continue
+            previous = [clean(sheet.cell(index, column).value) for index in range(max(1, row - 3), row)]
+            for index, value in enumerate(previous):
+                if re.fullmatch(r'\d{1,2}\.\d{1,2}\.\d{4}', value):
+                    date = value
+                    deadline = index > 0 and previous[index - 1] == 'DO'
+                    start_time = next((entry for entry in previous[index + 1:] if re.fullmatch(r'\d{2}:\d{2}', entry)), '')
+                    break
+            teams = [clean(sheet.cell(row + offset, column).value) for offset in (1, 2)]
+            series.append({'name': name, 'date': date, 'deadline': deadline, 'start_time': start_time, 'teams': teams})
+        if series:
+            rounds.append({'name': title, 'series': series})
+    return rounds
+
+
 source = load_workbook('source.xlsx', data_only=True)
 scouting = source['LoL - Scouting']
 stage = source['LoL - Group Stage']
+bracket = next((source[name] for name in source.sheetnames if ' '.join(name.split()) == 'LoL - Bracket'), None)
 
 matches = [[v.strftime('%H:%M') if isinstance(v, time) else v for v in row] for row in stage.values]
 
@@ -70,6 +94,8 @@ assert set(teams) == {code for codes in groups.values() for code in codes}
 result = {group: [teams[code] for code in codes] for group, codes in groups.items()}
 Path('matches.json').write_text(json.dumps(matches, ensure_ascii=True, indent=2))
 Path('rosters.json').write_text(json.dumps(result, indent=2, ensure_ascii=True))
+if bracket is not None:
+    Path('playoff.json').write_text(json.dumps(playoff_matches(bracket), indent=2, ensure_ascii=False), encoding='utf-8')
 accounts = {account['url'] for team in teams.values() for player in team['players'] for account in player['accounts']}
 print('Groups:', {group: len(codes) for group, codes in groups.items()})
 print('Roster slots:', sum(len(team['players']) for team in teams.values()))

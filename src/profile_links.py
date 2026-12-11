@@ -33,3 +33,15 @@ def resolve(url):
             target = opgg_url(region, identifier)
             return [target] if target else []
     return []
+
+
+def riot_id_from_opgg(url):
+    parsed = urlsplit(url)
+    path = parsed.path.strip('/').split('/')
+    if parsed.hostname != 'op.gg' or len(path) != 4 or path[:2] != ['lol', 'summoners']:
+        return None
+    name, separator, tag = unquote(path[3]).rpartition('-')
+    region = path[2].upper()
+    if region in ('EUW', 'EUNE') and separator and name and tag:
+        return region, name, tag
+    return None

@@ -9,7 +9,7 @@ from itertools import groupby
 
 
 
-from profile_links import opgg_url, resolve
+from profile_links import opgg_url, resolve, riot_id_from_opgg
 from rank_math import MASTER_BASE, TIERS, score
 
 linked_accounts = json.loads(Path('linked_accounts.json').read_text(encoding='utf-8'))
@@ -199,12 +199,8 @@ def team_riot_ids(players):
                 if parsed.hostname == 'lolpros.gg':
                     targets.extend(linked_accounts.get(target, []))
                     continue
-                path = parsed.path.strip('/').split('/')
-                if parsed.hostname != 'op.gg' or len(path) != 4 or path[:2] != ['lol', 'summoners']:
-                    continue
-                region = path[2].upper()
-                name, separator, tag = unquote(path[3]).rpartition('-')
-                if region in by_region and separator and name and tag:
+                if account := riot_id_from_opgg(target):
+                    region, name, tag = account
                     riot_id = f'{name}#{tag}'
                     by_region[region].setdefault(riot_id.casefold(), riot_id)
     return {region: list(ids.values()) for region, ids in by_region.items()}

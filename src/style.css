@@ -117,6 +117,14 @@ h3{font-size:23px}
 .matches th{color:var(--muted);font-size:13px}
 .matches tr>:nth-child(2){width:29%;text-align:center}
 .matches tr>:last-child{text-align:right}
+#tab-playoff:checked~main .rank-switch,#tab-playoff:checked~main>.rank-switch+span{display:none}
+.bracket{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.bracket ol,.bracket ul{list-style:none;padding:0}
+.bracket h3{margin-top:12px}
+.series{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:8px}
+.series small{color:var(--muted);margin-left:8px}
+.series ul{margin:8px 0 0;color:#d0daec}
+.series li+li{margin-top:4px}
 .groupintro{padding:20px 24px;border:1px solid color-mix(in srgb,var(--tone) 30%,#131926);background:linear-gradient(115deg,color-mix(in srgb,var(--tone) 16%,#131926),#131926);border-radius:12px;gap:18px}
 .groupintro h2{color:var(--tone)}
 .groupstat{margin-left:auto}

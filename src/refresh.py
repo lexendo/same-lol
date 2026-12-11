@@ -1,6 +1,7 @@
 """Build from the official tournament workbook and the available rank snapshots."""
 
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -9,6 +10,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.request import urlopen
+
+from riot_ranks import read_current_ranks
 
 
 SOURCE = Path(__file__).resolve().parent
@@ -40,6 +43,11 @@ def build_snapshot(output, local_workbook=None):
 
         subprocess.run([sys.executable, '-X', 'utf8', SOURCE / 'parse_rosters.py'], cwd=stage, check=True)
         snapshot = {'sheet_fetched_at': fetched_at.isoformat(timespec='seconds')}
+        if riot_key := os.environ.get('RIOT_API_KEY'):
+            current = read_current_ranks(stage, riot_key)
+            (stage / 'current_ranks.json').write_text(json.dumps(current), encoding='utf-8')
+            snapshot['rank_fetched_at'] = {'current': datetime.now(timezone.utc).isoformat(timespec='seconds')}
+            print(f'Riot Games API returned rank data for {len(current)} source profiles.')
         (stage / 'snapshot.json').write_text(json.dumps(snapshot), encoding='utf-8')
         subprocess.run([sys.executable, SOURCE / 'build.py', '--data-dir', stage, '--output', output], check=True)
 

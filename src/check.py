@@ -61,6 +61,15 @@ def check(page, url, width):
     page.locator('nav [for=tab-all]').click()
     page.locator('.card.E').click()
     expect(page.locator('#panel-E')).to_be_visible()
+    playoff_tab = page.locator('nav [for=tab-playoff]')
+    if playoff_tab.count():
+        playoff_tab.click()
+        playoff = page.locator('#panel-playoff')
+        expect(playoff.get_by_role('heading', name='Playoff')).to_be_visible()
+        expect(playoff.locator('.series')).to_have_count(18)
+        expect(playoff.get_by_text('Víťaz zápasu #1', exact=True)).to_be_visible()
+        expect(playoff.get_by_text('Víťaz zápasu #2', exact=True)).to_be_visible()
+        assert page.evaluate('document.documentElement.scrollWidth') <= width
     assert not errors, errors
 
 

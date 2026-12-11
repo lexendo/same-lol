@@ -35,7 +35,8 @@ def rank_status(mode):
     if not rank_results[mode]:
         return f'<p class="rank-status">{RANK_MODES[mode]} · údaje zatiaľ chýbajú</p>'
     if timestamp := rank_times.get(mode):
-        return f'<p class="rank-status">{RANK_MODES[mode]} · {date_label(timestamp)}</p>'
+        source = 'Riot Games API' if mode == 'current' else 'OP.GG'
+        return f'<p class="rank-status">{RANK_MODES[mode]} · {source} · {date_label(timestamp)}</p>'
     return ''
 
 rosters = {team['code']: render_roster(team)
@@ -139,6 +140,37 @@ def current_order(team):
     return (rank is None, -rank if rank is not None else 0, team['name'].casefold())
 
 
+playoff_path = Path('playoff.json')
+playoff = json.loads(playoff_path.read_text(encoding='utf-8')) if playoff_path.exists() else []
+qualifying = ('Prvé dva tímy z každej skupiny idú priamo do hlavného pavúka. Zo šiestich tretích miest '
+              'idú dva tímy priamo a štyri hrajú play-in. Víťaz zápasu #1 ide do #3 a víťaz #2 do #10.')
+
+
+def bracket_slot(slot):
+    if not slot or slot == 'TBD':
+        return 'Bude určené'
+    if slot[:1] in ('W', 'L') and slot[1:].isdigit():
+        label = 'Víťaz' if slot.startswith('W') else 'Zdolaný tím'
+        return f'{label} zápasu #{slot[1:]}'
+    return escape(slot)
+
+
+def bracket_panel():
+    sections = []
+    for round_data in playoff:
+        series = []
+        for match in round_data['series']:
+            name = '#' + match['name'] if match['name'].isdigit() else match['name'].capitalize()
+            date = ('Do ' if match['deadline'] else '') + match['date']
+            if match['start_time']:
+                date += ' · ' + match['start_time']
+            teams = ''.join(f'<li>{bracket_slot(slot)}</li>' for slot in match['teams'])
+            series.append(f'<li class="series"><strong>{escape(name)}</strong><small>{escape(date)}</small><ul>{teams}</ul></li>')
+        sections.append(f'<section><h3>{escape(round_data["name"])}</h3><ol>{"".join(series)}</ol></section>')
+    return f'''<section id="panel-playoff" class="panel playoff"><h2>Playoff</h2><p>{qualifying}</p>
+<div class="bracket">{''.join(sections)}</div></section>'''
+
+
 def page(view, subset):
     overview=view=='all'
     if overview:
@@ -179,13 +211,17 @@ def page(view, subset):
     {''.join(row(team,view,i) for i,team in enumerate(subset,1))}</table>
     <p class="empty" hidden>Žiadny tím ani hráč nevyhovuje vyhľadávaniu.</p></div>
     {note}
-    {'' if overview else match_table(view, subset)}</section>'''
+    {'' if overview else match_table(view, subset)}
+    {f'<p class="note">{qualifying}</p>' if not overview and playoff else ''}</section>'''
 
 views={'all':teams,**groups}
-controls=''.join(f'<input type="radio" name="view" class="control" id="tab-{g}" aria-controls="panel-{g}" {"checked" if g=="all" else ""}>' for g in views)
+tabs = [*views, *(['playoff'] if playoff else [])]
+controls=''.join(f'<input type="radio" name="view" class="control" id="tab-{g}" aria-controls="panel-{g}" {"checked" if g=="all" else ""}>' for g in tabs)
 nav='<label for="tab-all">Prehľad</label>'+''.join(f'<label class="{g}" for="tab-{g}"><i></i><span>Skupina </span>{g}</label>' for g in groups)
+if playoff:
+    nav += '<label for="tab-playoff">Playoff</label>'
 css=(source_dir / 'style.css').read_text(encoding='utf-8')
-for g in views:
+for g in tabs:
     css+=f'''
 #tab-{g}:checked ~ main #panel-{g} {{display:block}}
 #tab-{g}:checked ~ nav [for="tab-{g}"] {{color:var(--tone);border-color:currentColor}}
@@ -201,6 +237,8 @@ for tier in TIERS:
 for family in ('heading','body'):
     css+=f'@font-face{{font-family:{family}face;src:url(data:font/ttf;base64,{encoded(family+".ttf")})}}\n'
 panels=''.join(page(g,ts) for g,ts in views.items())
+if playoff:
+    panels += bracket_panel()
 licenses='\n'.join((source_dir / f).read_text(encoding='utf-8') for f in ['barlow.txt','condensed.txt'])
 output.parent.mkdir(exist_ok=True,parents=True)
 page_html = f'''<!doctype html><html lang="sk"><head><meta charset="utf-8">
@@ -220,7 +258,7 @@ page_html = f'''<!doctype html><html lang="sk"><head><meta charset="utf-8">
 {panels}
 <details class="help"><summary>Ako čítať poradie a ranky</summary>
 <p>Kliknutím na tím otvoríš súpisku a odkazy Multi OP.GG. Výhry a prehry sú jednotlivé hry. Pri rovnakom skóre dvoch tímov rozhoduje vyhraný vzájomný zápas. Ostatné nerozhodnuté prípady majú priebežne spoločné miesto, kým je známe rozhodnutie organizátora.</p>
-<p>Prepínač mení Solo/Duo ranky z OP.GG vo všetkých skupinách a súpiskách. Sezónny peak je zo sezóny 2026. Do priemeru započítame najlepší dostupný účet každého hráča základnej zostavy na EUW alebo EUNE. Unranked a nedostupné ranky sa vynechávajú. Každý tím s dostupným priemerom má v skupine rovnakú váhu.</p>
+<p>Prepínač mení Solo/Duo ranky vo všetkých skupinách a súpiskách. Sezónny peak je zo sezóny 2026. Do priemeru započítame najlepší dostupný účet každého hráča základnej zostavy na EUW alebo EUNE. Unranked a nedostupné ranky sa vynechávajú. Každý tím s dostupným priemerom má v skupine rovnakú váhu.</p>
 <p>Každá divízia má 100 bodov. Od Master 0 LP pridávame skutočné LP na spoločnej škále Master+. Poradie vychádza z presnej hodnoty. Zobrazené LP priemeru zaokrúhľujeme nadol.</p>
 <a href="{groups_url}">LoL Group Stage ↗</a> · <a href="{scouting_url}">LoL Scouting ↗</a> · OP.GG · LOLPros.GG</details>
 </main><script>{(source_dir / 'table.js').read_text(encoding='utf-8')}</script>
