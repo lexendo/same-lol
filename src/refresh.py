@@ -67,6 +67,8 @@ def build_snapshot(output, local_workbook=None, previous_rank_url=None):
         subprocess.run([sys.executable, SOURCE / 'build.py', '--data-dir', stage, '--output', output], check=True)
         if state and previous_rank_url:
             (output.parent / STATE_NAME).write_text(json.dumps(state, separators=(',', ':')), encoding='utf-8')
+        if verification := os.environ.get('RIOT_SITE_VERIFICATION'):
+            (output.parent / 'riot.txt').write_bytes(verification.encode('utf-8'))
 
 
 if __name__ == '__main__':

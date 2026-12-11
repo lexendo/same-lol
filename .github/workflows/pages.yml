@@ -30,6 +30,7 @@ jobs:
       - run: python src/refresh.py --output dist/index.html --previous-ranks https://lexendo.github.io/same-lol/riot-rank-state.json
         env:
           RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
+          RIOT_SITE_VERIFICATION: ${{ vars.RIOT_SITE_VERIFICATION }}
       - run: python src/check.py dist/index.html
       - uses: actions/upload-pages-artifact@v4
         with:
