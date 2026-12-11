@@ -265,6 +265,7 @@ page_html = f'''<!doctype html><html lang="sk"><head><meta charset="utf-8">
 <p>Prepínač mení Solo/Duo ranky vo všetkých skupinách a súpiskách. Peak sezóny 2026 vychádza z dostupného snapshotu a pozorovaných rankov. Do priemeru započítame najlepší dostupný účet každého hráča základnej zostavy na EUW alebo EUNE. Unranked a nedostupné ranky sa vynechávajú. Každý tím s dostupným priemerom má v skupine rovnakú váhu.</p>
 <p>Každá divízia má 100 bodov. Od Master 0 LP pridávame skutočné LP na spoločnej škále Master+. Poradie vychádza z presnej hodnoty. Zobrazené LP priemeru zaokrúhľujeme nadol.</p>
 <a href="{groups_url}">LoL Group Stage ↗</a> · <a href="{scouting_url}">LoL Scouting ↗</a> · OP.GG · LOLPros.GG</details>
+<footer class="credits" lang="en">SAME LoL is not endorsed by Riot Games and does not reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</footer>
 </main><script>{(source_dir / 'table.js').read_text(encoding='utf-8')}</script>
 <!-- {licenses} --></body></html>'''
 with NamedTemporaryFile(mode='w', encoding='utf-8', dir=output.parent, delete=False) as handle:

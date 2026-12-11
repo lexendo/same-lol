@@ -109,6 +109,7 @@ h3{font-size:23px}
 .help{margin-top:22px}
 .help summary{cursor:pointer}
 .help a{color:#91d8ff}
+.credits{margin-top:20px;color:var(--muted);font-size:13px;line-height:1.55}
 .match-link{color:var(--tone);font-size:14px;white-space:nowrap}
 .matches{margin-top:20px;scroll-margin-top:65px;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
 .matches summary{padding:14px 16px;cursor:pointer}
