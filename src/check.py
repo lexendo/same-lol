@@ -4,7 +4,7 @@ from pathlib import Path
 from playwright.sync_api import expect, sync_playwright
 
 
-def check(page, url, width):
+def check(page, url, width, require_current_rank=False):
     errors = []
     page.on('pageerror', lambda error: errors.append(str(error)))
     page.set_viewport_size({'width': width, 'height': 850})
@@ -17,6 +17,10 @@ def check(page, url, width):
     all_entries = overview.locator('.entry')
     assert all_entries.count() > 0
     expect(overview.locator('[data-rank-mode="peak"]:visible')).to_have_count(0)
+    if require_current_rank:
+        expect(page.locator('.rank-status:visible')).to_contain_text('Riot Games API')
+        expect(overview.locator('.entry[data-current-rank]:not([data-current-rank=""])').first).to_be_visible()
+        expect(overview.locator('.entry [data-rank-mode="current"] .ranklabel:visible').first).to_be_visible()
     page.get_by_text('Sezónny peak', exact=True).click()
     expect(page.get_by_role('radio', name='Sezónny peak')).to_be_checked()
     expect(overview.locator('[data-rank-mode="current"]:visible')).to_have_count(0)
@@ -77,12 +81,13 @@ def check(page, url, width):
 if __name__ == '__main__':
     parser = ArgumentParser(description='Verify both rank modes, all group tabs and mobile layouts.')
     parser.add_argument('page', nargs='?', default=str(Path(__file__).resolve().parent.parent / 'SAME_LoL_skupiny.html'))
+    parser.add_argument('--require-current-rank', action='store_true', help='Require published Riot rank values.')
     args = parser.parse_args()
     remote = args.page.startswith(('http://', 'https://'))
     url = args.page if remote else Path(args.page).resolve().as_uri()
     with sync_playwright() as playwright, playwright.chromium.launch(headless=True) as browser:
         for width in (1280, 390, 320, 300):
             page = browser.new_page(offline=not remote)
-            check(page, url, width)
+            check(page, url, width, args.require_current_rank)
             page.close()
             print(f'Browser checks passed at {width}px')

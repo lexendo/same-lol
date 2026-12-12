@@ -23,7 +23,10 @@ RANK_FILES = ('ranks.json', 'current_ranks.json', 'profile_mapping.json', 'linke
 MAX_WORKBOOK_BYTES = 10 * 1024 * 1024
 
 
-def build_snapshot(output, local_workbook=None, previous_rank_url=None):
+def build_snapshot(output, local_workbook=None, previous_rank_url=None, require_riot=False):
+    riot_key = os.environ.get('RIOT_API_KEY')
+    if require_riot and not riot_key:
+        raise SystemExit('Live Riot validation requires the RIOT_API_KEY secret.')
     with TemporaryDirectory(prefix='same-lol-') as directory:
         stage = Path(directory)
         workbook = stage / 'source.xlsx'
@@ -46,10 +49,13 @@ def build_snapshot(output, local_workbook=None, previous_rank_url=None):
         subprocess.run([sys.executable, '-X', 'utf8', SOURCE / 'parse_rosters.py'], cwd=stage, check=True)
         snapshot = {'sheet_fetched_at': fetched_at.isoformat(timespec='seconds')}
         state = load_previous(previous_rank_url)
-        if riot_key := os.environ.get('RIOT_API_KEY'):
+        if riot_key:
             try:
                 current = read_current_ranks(stage, riot_key)
             except URLError as error:
+                if require_riot:
+                    status = getattr(error, 'code', 'connection error')
+                    raise SystemExit(f'Live Riot validation failed ({status}).') from None
                 print(f'Riot Games API unavailable ({getattr(error, "code", "connection error")}). Retaining prior ranks.')
             else:
                 state = record_ranks(state, current, datetime.now(timezone.utc))
@@ -76,5 +82,6 @@ if __name__ == '__main__':
     parser.add_argument('--output', type=Path, default=SOURCE.parent / 'SAME_LoL_skupiny.html')
     parser.add_argument('--workbook', type=Path, help='Use a saved export to run the same checks offline.')
     parser.add_argument('--previous-ranks', help='Read the last published Riot rank snapshot.')
+    parser.add_argument('--require-riot', action='store_true', help='Fail if this build cannot fetch live Riot data.')
     args = parser.parse_args()
-    build_snapshot(args.output.resolve(), args.workbook, args.previous_ranks)
+    build_snapshot(args.output.resolve(), args.workbook, args.previous_ranks, args.require_riot)

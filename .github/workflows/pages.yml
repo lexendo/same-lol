@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      require_riot:
+        description: Require fresh Riot ranks before publishing
+        type: boolean
+        default: false
   schedule:
     - cron: '57 * * * *'
 
@@ -27,11 +32,24 @@ jobs:
       - run: python -m pip install -r src/requirements.txt playwright
       - run: python -m playwright install --with-deps chromium --only-shell
       - run: python -m unittest discover -s src -p test_rank_state.py
-      - run: python src/refresh.py --output dist/index.html --previous-ranks https://lexendo.github.io/same-lol/riot-rank-state.json
+      - run: |
+          refresh_args=()
+          if [[ "$REQUIRE_RIOT" == '1' ]]; then
+            refresh_args+=(--require-riot)
+          fi
+          python src/refresh.py --output dist/index.html --previous-ranks https://lexendo.github.io/same-lol/riot-rank-state.json "${refresh_args[@]}"
         env:
           RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
           RIOT_SITE_VERIFICATION: ${{ vars.RIOT_SITE_VERIFICATION }}
-      - run: python src/check.py dist/index.html
+          REQUIRE_RIOT: ${{ inputs.require_riot && '1' || '0' }}
+      - run: |
+          check_args=()
+          if [[ "$REQUIRE_RIOT" == '1' ]]; then
+            check_args+=(--require-current-rank)
+          fi
+          python src/check.py dist/index.html "${check_args[@]}"
+        env:
+          REQUIRE_RIOT: ${{ inputs.require_riot && '1' || '0' }}
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
