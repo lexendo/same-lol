@@ -39,7 +39,7 @@ jobs:
           fi
           python src/refresh.py --output dist/index.html --previous-ranks https://lexendo.github.io/same-lol/riot-rank-state.json "${refresh_args[@]}"
         env:
-          RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
+          RIOT_API_KEY: ${{ secrets.RIOT_PRODUCTION_KEY }}
           RIOT_SITE_VERIFICATION: ${{ vars.RIOT_SITE_VERIFICATION }}
           REQUIRE_RIOT: ${{ inputs.require_riot && '1' || '0' }}
       - run: |

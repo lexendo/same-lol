@@ -26,7 +26,7 @@ MAX_WORKBOOK_BYTES = 10 * 1024 * 1024
 def build_snapshot(output, local_workbook=None, previous_rank_url=None, require_riot=False):
     riot_key = os.environ.get('RIOT_API_KEY', '').strip()
     if require_riot and not riot_key:
-        raise SystemExit('Live Riot validation requires the RIOT_API_KEY secret.')
+        raise SystemExit('Live Riot validation requires a production key. Set the RIOT_PRODUCTION_KEY GitHub secret.')
     with TemporaryDirectory(prefix='same-lol-') as directory:
         stage = Path(directory)
         workbook = stage / 'source.xlsx'
