@@ -13,7 +13,7 @@ from urllib.error import URLError
 from urllib.request import urlopen
 
 from rank_state import STATE_NAME, load_previous, merge_peaks, record_ranks
-from riot_ranks import read_current_ranks
+from riot_ranks import read_current_ranks, riot_access_diagnostic
 
 
 SOURCE = Path(__file__).resolve().parent
@@ -24,7 +24,7 @@ MAX_WORKBOOK_BYTES = 10 * 1024 * 1024
 
 
 def build_snapshot(output, local_workbook=None, previous_rank_url=None, require_riot=False):
-    riot_key = os.environ.get('RIOT_API_KEY')
+    riot_key = os.environ.get('RIOT_API_KEY', '').strip()
     if require_riot and not riot_key:
         raise SystemExit('Live Riot validation requires the RIOT_API_KEY secret.')
     with TemporaryDirectory(prefix='same-lol-') as directory:
@@ -55,7 +55,10 @@ def build_snapshot(output, local_workbook=None, previous_rank_url=None, require_
             except URLError as error:
                 if require_riot:
                     status = getattr(error, 'code', 'connection error')
-                    raise SystemExit(f'Live Riot validation failed ({status}).') from None
+                    route = ' '.join(filter(None, (getattr(error, 'riot_host', ''), getattr(error, 'riot_operation', ''))))
+                    if status in (401, 403):
+                        print(riot_access_diagnostic(riot_key), flush=True)
+                    raise SystemExit(f'Live Riot validation failed ({status}) {route}.') from None
                 print(f'Riot Games API unavailable ({getattr(error, "code", "connection error")}). Retaining prior ranks.')
             else:
                 state = record_ranks(state, current, datetime.now(timezone.utc))

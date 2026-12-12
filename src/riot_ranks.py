@@ -26,11 +26,26 @@ def riot_get(host, path, key):
             if error.code == 404:
                 return None
             if attempt == 2 or error.code not in (429, 500, 502, 503, 504):
+                error.riot_operation = '/'.join(path.split('/')[:3])
+                error.riot_host = host
                 raise
             delay = int(error.headers.get('Retry-After', '3')) if error.code == 429 else 3
             if delay > 90:
                 raise
             sleep(max(1, delay))
+
+
+def riot_access_diagnostic(key):
+    # Report only provider status codes and the credential format, never the credential or response body.
+    try:
+        riot_get('euw1', 'lol/status/v4/platform-data', key)
+    except HTTPError as error:
+        status = f'HTTP {error.code}'
+    except OSError:
+        status = 'connection error'
+    else:
+        status = 'reachable'
+    return f'EUW platform status: {status}. Standard key prefix present: {key.startswith("RGAPI-")}.'
 
 
 def rank_from_entries(entries, profile):
