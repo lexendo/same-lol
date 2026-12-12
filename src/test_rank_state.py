@@ -36,6 +36,12 @@ class RankStateTest(TestCase):
         observed = {ACCOUNT: {'EUW': master(450), 'EUNE': master(200)}}
         self.assertEqual(merge_peaks(recorded, observed), {ACCOUNT: {'EUW': master(450), 'EUNE': master(500)}})
 
+    def test_merge_preserves_distinct_accounts_from_snapshot(self):
+        alternate = {**master(300), 'source': 'https://op.gg/lol/summoners/euw/Alt-EUW'}
+        recorded = {ACCOUNT: {'EUW': [master(400), alternate]}}
+        observed = {ACCOUNT: {'EUW': master(450)}}
+        self.assertEqual(merge_peaks(recorded, observed), {ACCOUNT: {'EUW': [master(450), alternate]}})
+
     def test_missing_public_state_starts_empty(self):
         address = 'https://lexendo.github.io/same-lol/riot-rank-state.json'
         with patch('rank_state.urlopen', side_effect=HTTPError(address, 404, 'Not Found', {}, None)):

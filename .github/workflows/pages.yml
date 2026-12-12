@@ -35,16 +35,16 @@ jobs:
       - run: |
           refresh_args=()
           if [[ "$REQUIRE_RIOT" == '1' ]]; then
-            refresh_args+=(--require-riot)
+            refresh_args+=(--require-riot --previous-ranks https://lexendo.github.io/same-lol/riot-rank-state.json)
           fi
-          python src/refresh.py --output dist/index.html --previous-ranks https://lexendo.github.io/same-lol/riot-rank-state.json "${refresh_args[@]}"
+          python src/refresh.py --output dist/index.html "${refresh_args[@]}"
         env:
-          RIOT_API_KEY: ${{ secrets.RIOT_PRODUCTION_KEY }}
+          RIOT_API_KEY: ${{ inputs.require_riot && secrets.RIOT_PRODUCTION_KEY || '' }}
           RIOT_SITE_VERIFICATION: ${{ vars.RIOT_SITE_VERIFICATION }}
           REQUIRE_RIOT: ${{ inputs.require_riot && '1' || '0' }}
       - run: |
           check_args=()
-          if [[ "$REQUIRE_RIOT" == '1' ]]; then
+          if [[ "$REQUIRE_RIOT" == '1' || -f src/current_ranks.json ]]; then
             check_args+=(--require-current-rank)
           fi
           python src/check.py dist/index.html "${check_args[@]}"

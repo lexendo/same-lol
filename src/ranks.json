@@ -1,3134 +1,3814 @@
 {
   "http://lolpros.gg/player/equa": {
-    "EUW": {
-      "tier": "Diamond",
-      "division": 1,
-      "lp": 45,
-      "source": "https://op.gg/lol/summoners/euw/MLADY%20RASlSTA-slota",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Diamond",
+        "division": 1,
+        "lp": 45,
+        "source": "https://op.gg/lol/summoners/euw/MLADY%20RASlSTA-slota",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://dpm.lol/MYVILLAIN-RAT": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 1,
-      "lp": 47,
-      "source": "https://op.gg/lol/summoners/eune/MYVILLAIN-RAT",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://lolprofile.net/summoner/eune/Y8%20BMX%201999-EUNE": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/Y8%20BMX%201999-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 1,
+        "lp": 47,
+        "source": "https://op.gg/lol/summoners/eune/MYVILLAIN-RAT",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://lolpros.gg/player/awerpis": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 1437,
-      "source": "https://op.gg/lol/summoners/euw/Crystalline%20eyes-Aria",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 1437,
+        "source": "https://op.gg/lol/summoners/euw/Crystalline%20eyes-Aria",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      },
+      {
+        "tier": "Emerald",
+        "division": 3,
+        "lp": 51,
+        "source": "https://op.gg/lol/summoners/euw/Dragon%20Heart-Drgnc",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://lolpros.gg/player/deepe": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 1281,
-      "source": "https://op.gg/lol/summoners/euw/Semir%20Gerkhan-SIGMA",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 1281,
+        "source": "https://op.gg/lol/summoners/euw/Semir%20Gerkhan-SIGMA",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      },
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 285,
+        "source": "https://op.gg/lol/summoners/euw/Semir%20Gerkhan-COBRA",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      },
+      {
+        "tier": "Diamond",
+        "division": 1,
+        "lp": 19,
+        "source": "https://op.gg/lol/summoners/euw/Rush%20Fanboy-EUW",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      },
+      {
+        "tier": "Diamond",
+        "division": 1,
+        "lp": 16,
+        "source": "https://op.gg/lol/summoners/euw/Judy%20Hopps-00000",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://lolpros.gg/player/godirr": {
-    "EUW": {
-      "tier": "Grandmaster",
-      "division": null,
-      "lp": 1975,
-      "source": "https://op.gg/lol/summoners/euw/15kg%20TikTok%20Star-GO%C4%8E%C3%81K",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Grandmaster",
+        "division": null,
+        "lp": 1975,
+        "source": "https://op.gg/lol/summoners/euw/15kg%20TikTok%20Star-GO%C4%8E%C3%81K",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      },
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 1312,
+        "source": "https://op.gg/lol/summoners/euw/Michal%20Straka-JUDr",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      },
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 324,
+        "source": "https://op.gg/lol/summoners/euw/Patrik%20Vrbovsky-Cigan",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      },
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 30,
+        "source": "https://op.gg/lol/summoners/euw/Godirr-k%C3%A1res",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://lolpros.gg/player/miflond": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 861,
-      "source": "https://op.gg/lol/summoners/euw/majkel%20d%C5%BEordan-NBA",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 861,
+        "source": "https://op.gg/lol/summoners/euw/majkel%20d%C5%BEordan-NBA",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      },
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 155,
+        "source": "https://op.gg/lol/summoners/euw/Ousmane%20Balondor-doue",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://lolpros.gg/player/raining": {
-    "EUW": {
-      "tier": "Challenger",
-      "division": null,
-      "lp": 2584,
-      "source": "https://op.gg/lol/summoners/euw/burning%20bridges-TBH",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Challenger",
+        "division": null,
+        "lp": 2584,
+        "source": "https://op.gg/lol/summoners/euw/burning%20bridges-TBH",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      },
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 1026,
+        "source": "https://op.gg/lol/summoners/euw/Chief%20of%20Sin-WKND",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/de/lol/multisearch/euw?summoners=llionell+mesi%23goat%2C%2CSlovensky+Dr+Dre%23DRE": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 593,
-      "source": "https://op.gg/lol/summoners/euw/Slovensky%20Dr%20Dre-DRE",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 593,
+        "source": "https://op.gg/lol/summoners/euw/Slovensky%20Dr%20Dre-DRE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      },
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 559,
+        "source": "https://op.gg/lol/summoners/euw/llionell%20mesi-goat",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/de/lol/summoners/eune/BEYOND%20GOD-EUNE": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 1,
-      "lp": 15,
-      "source": "https://op.gg/lol/summoners/eune/BEYOND%20GOD-EUNE",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/de/lol/summoners/eune/ILoveEmoGirlsUwU-ILL": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/ILoveEmoGirlsUwU-ILL",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 1,
+        "lp": 15,
+        "source": "https://op.gg/lol/summoners/eune/BEYOND%20GOD-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/de/lol/summoners/eune/ILoveMyDeerGF-L9L9": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 1,
-      "lp": 54,
-      "source": "https://op.gg/lol/summoners/eune/ILoveMyDeerGF-L9L9",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/de/lol/summoners/eune/Kim%20Minji-IMiss": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/Kim%20Minji-IMiss",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 1,
+        "lp": 54,
+        "source": "https://op.gg/lol/summoners/eune/ILoveMyDeerGF-L9L9",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/de/lol/summoners/eune/Nelson%20Mandela-Zayo": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 374,
-      "source": "https://op.gg/lol/summoners/eune/Nelson%20Mandela-Zayo",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 374,
+        "source": "https://op.gg/lol/summoners/eune/Nelson%20Mandela-Zayo",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/de/lol/summoners/euw/SATISFACTION-NGP": {
-    "EUW": {
-      "tier": "Platinum",
-      "division": 1,
-      "lp": 49,
-      "source": "https://op.gg/lol/summoners/euw/SATISFACTION-NGP",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Platinum",
+        "division": 1,
+        "lp": 49,
+        "source": "https://op.gg/lol/summoners/euw/SATISFACTION-NGP",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/de/lol/summoners/euw/TURBOFISTER67-RANK1": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 8,
-      "source": "https://op.gg/lol/summoners/euw/TURBOFISTER67-RANK1",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 8,
+        "source": "https://op.gg/lol/summoners/euw/TURBOFISTER67-RANK1",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/de/lol/summoners/euw/change%20of%20heart-7おいしい": {
-    "EUW": {
-      "tier": "Diamond",
-      "division": 2,
-      "lp": 14,
-      "source": "https://op.gg/lol/summoners/euw/change%20of%20heart-7%E3%81%8A%E3%81%84%E3%81%97%E3%81%84",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Diamond",
+        "division": 2,
+        "lp": 14,
+        "source": "https://op.gg/lol/summoners/euw/change%20of%20heart-7%E3%81%8A%E3%81%84%E3%81%97%E3%81%84",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/de/lol/summoners/euw/나는%20이모%20여자를%20사랑한다-UwU": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 1446,
-      "source": "https://op.gg/lol/summoners/euw/%EB%82%98%EB%8A%94%20%EC%9D%B4%EB%AA%A8%20%EC%97%AC%EC%9E%90%EB%A5%BC%20%EC%82%AC%EB%9E%91%ED%95%9C%EB%8B%A4-UwU",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 1446,
+        "source": "https://op.gg/lol/summoners/euw/%EB%82%98%EB%8A%94%20%EC%9D%B4%EB%AA%A8%20%EC%97%AC%EC%9E%90%EB%A5%BC%20%EC%82%AC%EB%9E%91%ED%95%9C%EB%8B%A4-UwU",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/de/lol/summoners/euw/문자%20T의%20아우라-INT": {
-    "EUW": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 4,
-      "source": "https://op.gg/lol/summoners/euw/%EB%AC%B8%EC%9E%90%20T%EC%9D%98%20%EC%95%84%EC%9A%B0%EB%9D%BC-INT",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/fr/lol/summoners/eune/猶豫就是失敗-UwU": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/%E7%8C%B6%E8%B1%AB%E5%B0%B1%E6%98%AF%E5%A4%B1%E6%95%97-UwU",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 4,
+        "source": "https://op.gg/lol/summoners/euw/%EB%AC%B8%EC%9E%90%20T%EC%9D%98%20%EC%95%84%EC%9A%B0%EB%9D%BC-INT",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/fr/lol/summoners/euw/yurii-lov3": {
-    "EUW": {
-      "tier": "Silver",
-      "division": 4,
-      "lp": 19,
-      "source": "https://op.gg/lol/summoners/euw/yurii-lov3",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Silver",
+        "division": 4,
+        "lp": 19,
+        "source": "https://op.gg/lol/summoners/euw/yurii-lov3",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/%C3%90%C5%BEejno-VTP": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 57,
-      "source": "https://op.gg/lol/summoners/eune/%C3%90%C5%BEejno-VTP",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/lol/summoners/eune/%C3%9Asvit-EUNE": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/%C3%9Asvit-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 57,
+        "source": "https://op.gg/lol/summoners/eune/%C3%90%C5%BEejno-VTP",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Adela%20Stajníková-EUNE": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 1,
-      "lp": 57,
-      "source": "https://op.gg/lol/summoners/eune/Adela%20Stajn%C3%ADkov%C3%A1-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 1,
+        "lp": 57,
+        "source": "https://op.gg/lol/summoners/eune/Adela%20Stajn%C3%ADkov%C3%A1-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Arz3n-urmom": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 68,
-      "source": "https://op.gg/lol/summoners/eune/Arz3n-urmom",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/lol/summoners/eune/Bager-2231": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/Bager-2231",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 68,
+        "source": "https://op.gg/lol/summoners/eune/Arz3n-urmom",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Better%20Jg%20winz-EUNE": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 1,
-      "lp": 38,
-      "source": "https://op.gg/lol/summoners/eune/Better%20Jg%20winz-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 1,
+        "lp": 38,
+        "source": "https://op.gg/lol/summoners/eune/Better%20Jg%20winz-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/BezKafeAniNaKrok-Vendo": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 3,
-      "lp": 51,
-      "source": "https://op.gg/lol/summoners/eune/BezKafeAniNaKrok-Vendo",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 3,
+        "lp": 51,
+        "source": "https://op.gg/lol/summoners/eune/BezKafeAniNaKrok-Vendo",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Bin%C3%A1rny%20Biz%C3%B3n-BOH": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 659,
-      "source": "https://op.gg/lol/summoners/eune/Bin%C3%A1rny%20Biz%C3%B3n-BOH",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 659,
+        "source": "https://op.gg/lol/summoners/eune/Bin%C3%A1rny%20Biz%C3%B3n-BOH",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Boniček-5457": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 31,
-      "source": "https://op.gg/lol/summoners/eune/Boni%C4%8Dek-5457",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 4,
+        "lp": 31,
+        "source": "https://op.gg/lol/summoners/eune/Boni%C4%8Dek-5457",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Capilla-TUS.": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 2,
-      "lp": 65,
-      "source": "https://op.gg/lol/summoners/eune/Capilla-TUS.",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 2,
+        "lp": 65,
+        "source": "https://op.gg/lol/summoners/eune/Capilla-TUS.",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Creamwasfaken-EUNE": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 2,
-      "lp": 70,
-      "source": "https://op.gg/lol/summoners/eune/Creamwasfaken-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 2,
+        "lp": 70,
+        "source": "https://op.gg/lol/summoners/eune/Creamwasfaken-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Cxshcartii-FWÆH": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 2,
-      "lp": 53,
-      "source": "https://op.gg/lol/summoners/eune/Cxshcartii-FW%C3%86H",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 2,
+        "lp": 53,
+        "source": "https://op.gg/lol/summoners/eune/Cxshcartii-FW%C3%86H",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/D3jv000-999": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 3,
-      "lp": 98,
-      "source": "https://op.gg/lol/summoners/eune/D3jv000-999",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 3,
+        "lp": 98,
+        "source": "https://op.gg/lol/summoners/eune/D3jv000-999",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/DADZI%20PADZI-PRASA": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 18,
-      "source": "https://op.gg/lol/summoners/eune/DADZI%20PADZI-PRASA",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/lol/summoners/eune/Dragon%20Essence-Drgnc": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/Dragon%20Essence-Drgnc",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/lol/summoners/eune/Duo%20Dino-VTP": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/Duo%20Dino-VTP",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 18,
+        "source": "https://op.gg/lol/summoners/eune/DADZI%20PADZI-PRASA",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/DuriN-7398": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 1,
-      "lp": 52,
-      "source": "https://op.gg/lol/summoners/eune/DuriN-7398",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 1,
+        "lp": 52,
+        "source": "https://op.gg/lol/summoners/eune/DuriN-7398",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Dušankoza25-1032": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 98,
-      "source": "https://op.gg/lol/summoners/eune/Du%C5%A1ankoza25-1032",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 98,
+        "source": "https://op.gg/lol/summoners/eune/Du%C5%A1ankoza25-1032",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Enzo%20Trubenzo-EUNE": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 2,
-      "lp": 71,
-      "source": "https://op.gg/lol/summoners/eune/Enzo%20Trubenzo-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 2,
+        "lp": 71,
+        "source": "https://op.gg/lol/summoners/eune/Enzo%20Trubenzo-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/FeatherFury-Storm": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 54,
-      "source": "https://op.gg/lol/summoners/eune/FeatherFury-Storm",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 4,
+        "lp": 54,
+        "source": "https://op.gg/lol/summoners/eune/FeatherFury-Storm",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Fiji13-BOMB": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 13,
-      "source": "https://op.gg/lol/summoners/eune/Fiji13-BOMB",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 13,
+        "source": "https://op.gg/lol/summoners/eune/Fiji13-BOMB",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/HONCAJZLIK-GULKY,": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 88,
-      "source": "https://op.gg/lol/summoners/eune/HONCAJZLIK-GULKY%2C",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 4,
+        "lp": 88,
+        "source": "https://op.gg/lol/summoners/eune/HONCAJZLIK-GULKY%2C",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/HromadoMan-EUNE": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 3,
-      "lp": 44,
-      "source": "https://op.gg/lol/summoners/eune/HromadoMan-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 3,
+        "lp": 44,
+        "source": "https://op.gg/lol/summoners/eune/HromadoMan-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/ILikeCorgis-2628": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 3,
-      "lp": 82,
-      "source": "https://op.gg/lol/summoners/eune/ILikeCorgis-2628",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 3,
+        "lp": 82,
+        "source": "https://op.gg/lol/summoners/eune/ILikeCorgis-2628",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Jakub04-8397": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 3,
-      "lp": 73,
-      "source": "https://op.gg/lol/summoners/eune/Jakub04-8397",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 3,
+        "lp": 73,
+        "source": "https://op.gg/lol/summoners/eune/Jakub04-8397",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Just%20Surrender-12345": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 214,
-      "source": "https://op.gg/lol/summoners/eune/Just%20Surrender-12345",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 214,
+        "source": "https://op.gg/lol/summoners/eune/Just%20Surrender-12345",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Kajdas-KJD": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 3,
-      "lp": 90,
-      "source": "https://op.gg/lol/summoners/eune/Kajdas-KJD",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 3,
+        "lp": 90,
+        "source": "https://op.gg/lol/summoners/eune/Kajdas-KJD",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Kl%C3%A1ti%C4%8DKo%C4%8Dkoholek-SMASH": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 758,
-      "source": "https://op.gg/lol/summoners/eune/Kl%C3%A1ti%C4%8DKo%C4%8Dkoholek-SMASH",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 758,
+        "source": "https://op.gg/lol/summoners/eune/Kl%C3%A1ti%C4%8DKo%C4%8Dkoholek-SMASH",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Kofolaaa-EUNE": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 2,
-      "lp": 96,
-      "source": "https://op.gg/lol/summoners/eune/Kofolaaa-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 2,
+        "lp": 96,
+        "source": "https://op.gg/lol/summoners/eune/Kofolaaa-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Kuromi%20애인-meow": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 1,
-      "lp": 3,
-      "source": "https://op.gg/lol/summoners/eune/Kuromi%20%EC%95%A0%EC%9D%B8-meow",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 1,
+        "lp": 3,
+        "source": "https://op.gg/lol/summoners/eune/Kuromi%20%EC%95%A0%EC%9D%B8-meow",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/L9%20larper-RQEWQ": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 1,
-      "lp": 71,
-      "source": "https://op.gg/lol/summoners/eune/L9%20larper-RQEWQ",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 1,
+        "lp": 71,
+        "source": "https://op.gg/lol/summoners/eune/L9%20larper-RQEWQ",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Last%20Hope%20OF%20EU-ICE": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 1,
-      "lp": 50,
-      "source": "https://op.gg/lol/summoners/eune/Last%20Hope%20OF%20EU-ICE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 1,
+        "lp": 50,
+        "source": "https://op.gg/lol/summoners/eune/Last%20Hope%20OF%20EU-ICE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Lom%C3%ADtko-L69": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 57,
-      "source": "https://op.gg/lol/summoners/eune/Lom%C3%ADtko-L69",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/lol/summoners/eune/Lynae-THICC": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/Lynae-THICC",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 4,
+        "lp": 57,
+        "source": "https://op.gg/lol/summoners/eune/Lom%C3%ADtko-L69",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/MEOWGLI-ADHD": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 2,
-      "lp": 13,
-      "source": "https://op.gg/lol/summoners/eune/MEOWGLI-ADHD",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/lol/summoners/eune/Madeline-7568": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/Madeline-7568",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 2,
+        "lp": 13,
+        "source": "https://op.gg/lol/summoners/eune/MEOWGLI-ADHD",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/MakeMeUrChair-EUNE": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 1,
-      "lp": 12,
-      "source": "https://op.gg/lol/summoners/eune/MakeMeUrChair-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 1,
+        "lp": 12,
+        "source": "https://op.gg/lol/summoners/eune/MakeMeUrChair-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Matqo-ezpz": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 2,
-      "source": "https://op.gg/lol/summoners/eune/Matqo-ezpz",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 2,
+        "source": "https://op.gg/lol/summoners/eune/Matqo-ezpz",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/MrMaryan-vamos": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 1,
-      "lp": 3,
-      "source": "https://op.gg/lol/summoners/eune/MrMaryan-vamos",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 1,
+        "lp": 3,
+        "source": "https://op.gg/lol/summoners/eune/MrMaryan-vamos",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Nasypaný%20Laci-CHAMP": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 1,
-      "lp": 17,
-      "source": "https://op.gg/lol/summoners/eune/Nasypan%C3%BD%20Laci-CHAMP",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 1,
+        "lp": 17,
+        "source": "https://op.gg/lol/summoners/eune/Nasypan%C3%BD%20Laci-CHAMP",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/NePilC-TRAP": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 424,
-      "source": "https://op.gg/lol/summoners/eune/NePilC-TRAP",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 424,
+        "source": "https://op.gg/lol/summoners/eune/NePilC-TRAP",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/NoGamesrly-EUNE": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 3,
-      "lp": 78,
-      "source": "https://op.gg/lol/summoners/eune/NoGamesrly-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 3,
+        "lp": 78,
+        "source": "https://op.gg/lol/summoners/eune/NoGamesrly-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Panvica-COOK": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 11,
-      "source": "https://op.gg/lol/summoners/eune/Panvica-COOK",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 11,
+        "source": "https://op.gg/lol/summoners/eune/Panvica-COOK",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Pappaa-mexic": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 1,
-      "source": "https://op.gg/lol/summoners/eune/Pappaa-mexic",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 4,
+        "lp": 1,
+        "source": "https://op.gg/lol/summoners/eune/Pappaa-mexic",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Patr%C3%B3n-xdd": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 3,
-      "lp": 11,
-      "source": "https://op.gg/lol/summoners/eune/Patr%C3%B3n-xdd",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 3,
+        "lp": 11,
+        "source": "https://op.gg/lol/summoners/eune/Patr%C3%B3n-xdd",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Patrex-AGRF": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 668,
-      "source": "https://op.gg/lol/summoners/eune/Patrex-AGRF",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 668,
+        "source": "https://op.gg/lol/summoners/eune/Patrex-AGRF",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Petersson-2003": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 1,
-      "lp": 29,
-      "source": "https://op.gg/lol/summoners/eune/Petersson-2003",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 1,
+        "lp": 29,
+        "source": "https://op.gg/lol/summoners/eune/Petersson-2003",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/ProstePalo-EUNE": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 25,
-      "source": "https://op.gg/lol/summoners/eune/ProstePalo-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 25,
+        "source": "https://op.gg/lol/summoners/eune/ProstePalo-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Rainbownii-EUNE": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 72,
-      "source": "https://op.gg/lol/summoners/eune/Rainbownii-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 72,
+        "source": "https://op.gg/lol/summoners/eune/Rainbownii-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Rastafarian-0089": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 2,
-      "lp": 16,
-      "source": "https://op.gg/lol/summoners/eune/Rastafarian-0089",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 2,
+        "lp": 16,
+        "source": "https://op.gg/lol/summoners/eune/Rastafarian-0089",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Running%20in%20zone2-YUUMI": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 56,
-      "source": "https://op.gg/lol/summoners/eune/Running%20in%20zone2-YUUMI",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 56,
+        "source": "https://op.gg/lol/summoners/eune/Running%20in%20zone2-YUUMI",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/S09-EUNE": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 2,
-      "lp": 29,
-      "source": "https://op.gg/lol/summoners/eune/S09-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 2,
+        "lp": 29,
+        "source": "https://op.gg/lol/summoners/eune/S09-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Seshike-sadge": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 2,
-      "lp": 25,
-      "source": "https://op.gg/lol/summoners/eune/Seshike-sadge",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 2,
+        "lp": 25,
+        "source": "https://op.gg/lol/summoners/eune/Seshike-sadge",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/ShizuKayn-KAYN": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 3,
-      "lp": 98,
-      "source": "https://op.gg/lol/summoners/eune/ShizuKayn-KAYN",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 3,
+        "lp": 98,
+        "source": "https://op.gg/lol/summoners/eune/ShizuKayn-KAYN",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/T1%20Oebavac-PTKO": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 40,
-      "source": "https://op.gg/lol/summoners/eune/T1%20Oebavac-PTKO",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 40,
+        "source": "https://op.gg/lol/summoners/eune/T1%20Oebavac-PTKO",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/TeaYem-EUNE": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 3,
-      "lp": 70,
-      "source": "https://op.gg/lol/summoners/eune/TeaYem-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 3,
+        "lp": 70,
+        "source": "https://op.gg/lol/summoners/eune/TeaYem-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/TheRestartedOne-6969": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 1,
-      "lp": 95,
-      "source": "https://op.gg/lol/summoners/eune/TheRestartedOne-6969",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 1,
+        "lp": 95,
+        "source": "https://op.gg/lol/summoners/eune/TheRestartedOne-6969",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Timmy%20The%20Piker-EUNE": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 1,
-      "lp": 34,
-      "source": "https://op.gg/lol/summoners/eune/Timmy%20The%20Piker-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 1,
+        "lp": 34,
+        "source": "https://op.gg/lol/summoners/eune/Timmy%20The%20Piker-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/TrivialMonkey04-6607": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 2,
-      "lp": 21,
-      "source": "https://op.gg/lol/summoners/eune/TrivialMonkey04-6607",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 2,
+        "lp": 21,
+        "source": "https://op.gg/lol/summoners/eune/TrivialMonkey04-6607",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/TulipanDiff-6969": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 7,
-      "source": "https://op.gg/lol/summoners/eune/TulipanDiff-6969",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 7,
+        "source": "https://op.gg/lol/summoners/eune/TulipanDiff-6969",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/WarDeady69-EUNE": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 19,
-      "source": "https://op.gg/lol/summoners/eune/WarDeady69-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 19,
+        "source": "https://op.gg/lol/summoners/eune/WarDeady69-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/XXRice%20EnjoyerXX-0404": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 3,
-      "lp": 59,
-      "source": "https://op.gg/lol/summoners/eune/XXRice%20EnjoyerXX-0404",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 3,
+        "lp": 59,
+        "source": "https://op.gg/lol/summoners/eune/XXRice%20EnjoyerXX-0404",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Yorstin-1331": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 91,
-      "source": "https://op.gg/lol/summoners/eune/Yorstin-1331",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 91,
+        "source": "https://op.gg/lol/summoners/eune/Yorstin-1331",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/dustypear-aura": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 1380,
-      "source": "https://op.gg/lol/summoners/eune/dustypear-aura",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 1380,
+        "source": "https://op.gg/lol/summoners/eune/dustypear-aura",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/erik36-fren": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 3,
-      "lp": 19,
-      "source": "https://op.gg/lol/summoners/eune/erik36-fren",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/lol/summoners/eune/fil-7085": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/fil-7085",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 3,
+        "lp": 19,
+        "source": "https://op.gg/lol/summoners/eune/erik36-fren",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/froxis999-6969": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 3,
-      "lp": 36,
-      "source": "https://op.gg/lol/summoners/eune/froxis999-6969",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 3,
+        "lp": 36,
+        "source": "https://op.gg/lol/summoners/eune/froxis999-6969",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/igoriskohf69-EUNE": {
-    "EUNE": {
-      "tier": "Iron",
-      "division": 1,
-      "lp": 66,
-      "source": "https://op.gg/lol/summoners/eune/igoriskohf69-EUNE",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/lol/summoners/eune/kobie-6767": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/kobie-6767",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Iron",
+        "division": 1,
+        "lp": 66,
+        "source": "https://op.gg/lol/summoners/eune/igoriskohf69-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/mokrysen-1400": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 94,
-      "source": "https://op.gg/lol/summoners/eune/mokrysen-1400",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 94,
+        "source": "https://op.gg/lol/summoners/eune/mokrysen-1400",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/mxtsu-m0nky": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 1,
-      "lp": 66,
-      "source": "https://op.gg/lol/summoners/eune/mxtsu-m0nky",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 1,
+        "lp": 66,
+        "source": "https://op.gg/lol/summoners/eune/mxtsu-m0nky",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/opica-6767": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 4,
-      "lp": 43,
-      "source": "https://op.gg/lol/summoners/eune/opica-6767",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 4,
+        "lp": 43,
+        "source": "https://op.gg/lol/summoners/eune/opica-6767",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/pankO-david": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 2,
-      "lp": 8,
-      "source": "https://op.gg/lol/summoners/eune/pankO-david",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 2,
+        "lp": 8,
+        "source": "https://op.gg/lol/summoners/eune/pankO-david",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/qerryZ-EUNE": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 4,
-      "lp": 0,
-      "source": "https://op.gg/lol/summoners/eune/qerryZ-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 4,
+        "lp": 0,
+        "source": "https://op.gg/lol/summoners/eune/qerryZ-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/samko-69420": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 1,
-      "lp": 25,
-      "source": "https://op.gg/lol/summoners/eune/samko-69420",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/lol/summoners/eune/vargaše-5457": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/varga%C5%A1e-5457",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 1,
+        "lp": 25,
+        "source": "https://op.gg/lol/summoners/eune/samko-69420",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/vidik08-EUNE": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 100,
-      "source": "https://op.gg/lol/summoners/eune/vidik08-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 100,
+        "source": "https://op.gg/lol/summoners/eune/vidik08-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/whatsaheart-5457": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 4,
-      "lp": 53,
-      "source": "https://op.gg/lol/summoners/eune/whatsaheart-5457",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 4,
+        "lp": 53,
+        "source": "https://op.gg/lol/summoners/eune/whatsaheart-5457",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/xrelktz-4595": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 42,
-      "source": "https://op.gg/lol/summoners/eune/xrelktz-4595",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/lol/summoners/eune/zabzab-supp": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/zabzab-supp",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 42,
+        "source": "https://op.gg/lol/summoners/eune/xrelktz-4595",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/Čierny%20Bača-GCFN": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 1,
-      "lp": 36,
-      "source": "https://op.gg/lol/summoners/eune/%C4%8Cierny%20Ba%C4%8Da-GCFN",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 1,
+        "lp": 36,
+        "source": "https://op.gg/lol/summoners/eune/%C4%8Cierny%20Ba%C4%8Da-GCFN",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/eune/브런%20폴리쉬-UWU": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 67,
-      "source": "https://op.gg/lol/summoners/eune/%EB%B8%8C%EB%9F%B0%20%ED%8F%B4%EB%A6%AC%EC%89%AC-UWU",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 4,
+        "lp": 67,
+        "source": "https://op.gg/lol/summoners/eune/%EB%B8%8C%EB%9F%B0%20%ED%8F%B4%EB%A6%AC%EC%89%AC-UWU",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/Bedral-EUW": {
-    "EUW": {
-      "tier": "Emerald",
-      "division": 1,
-      "lp": 75,
-      "source": "https://op.gg/lol/summoners/euw/Bedral-EUW",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Emerald",
+        "division": 1,
+        "lp": 75,
+        "source": "https://op.gg/lol/summoners/euw/Bedral-EUW",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/BeerDemolisher-0420": {
-    "EUW": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 52,
-      "source": "https://op.gg/lol/summoners/euw/BeerDemolisher-0420",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 52,
+        "source": "https://op.gg/lol/summoners/euw/BeerDemolisher-0420",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/D%C5%BEejn%C3%B8-VTP": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 546,
-      "source": "https://op.gg/lol/summoners/euw/D%C5%BEejn%C3%B8-VTP",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 546,
+        "source": "https://op.gg/lol/summoners/euw/D%C5%BEejn%C3%B8-VTP",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/Goksi-Bakus": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 1267,
-      "source": "https://op.gg/lol/summoners/euw/Goksi-Bakus",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 1267,
+        "source": "https://op.gg/lol/summoners/euw/Goksi-Bakus",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/Gruben-GAREN": {
-    "EUW": {
-      "tier": "Diamond",
-      "division": 3,
-      "lp": 59,
-      "source": "https://op.gg/lol/summoners/euw/Gruben-GAREN",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Diamond",
+        "division": 3,
+        "lp": 59,
+        "source": "https://op.gg/lol/summoners/euw/Gruben-GAREN",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/I%20miss%20her-HECA": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 328,
-      "source": "https://op.gg/lol/summoners/euw/I%20miss%20her-HECA",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/lol/summoners/euw/KJD-sg22": {
-    "EUW": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/euw/KJD-sg22",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 328,
+        "source": "https://op.gg/lol/summoners/euw/I%20miss%20her-HECA",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/Kaynceled-777": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 203,
-      "source": "https://op.gg/lol/summoners/euw/Kaynceled-777",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 203,
+        "source": "https://op.gg/lol/summoners/euw/Kaynceled-777",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/Klatik-SMASH": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 259,
-      "source": "https://op.gg/lol/summoners/euw/Klatik-SMASH",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 259,
+        "source": "https://op.gg/lol/summoners/euw/Klatik-SMASH",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/LailaLaila-VTP": {
-    "EUW": {
-      "tier": "Emerald",
-      "division": 1,
-      "lp": 97,
-      "source": "https://op.gg/lol/summoners/euw/LailaLaila-VTP",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Emerald",
+        "division": 1,
+        "lp": 97,
+        "source": "https://op.gg/lol/summoners/euw/LailaLaila-VTP",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/Madeline-Qrrea": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 969,
-      "source": "https://op.gg/lol/summoners/euw/Madeline-Qrrea",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/lol/summoners/euw/Martin%20Jakubec-KKT": {
-    "EUW": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/euw/Martin%20Jakubec-KKT",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/lol/summoners/euw/Nautqo-DYDY": {
-    "EUW": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/euw/Nautqo-DYDY",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 969,
+        "source": "https://op.gg/lol/summoners/euw/Madeline-Qrrea",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/RunnerTV7-77777+": {
-    "EUW": {
-      "tier": "Emerald",
-      "division": 3,
-      "lp": 3,
-      "source": "https://op.gg/lol/summoners/euw/RunnerTV7-77777",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Emerald",
+        "division": 3,
+        "lp": 3,
+        "source": "https://op.gg/lol/summoners/euw/RunnerTV7-77777",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/Safírový%20rytier-EUW": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 1397,
-      "source": "https://op.gg/lol/summoners/euw/Saf%C3%ADrov%C3%BD%20rytier-EUW",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 1397,
+        "source": "https://op.gg/lol/summoners/euw/Saf%C3%ADrov%C3%BD%20rytier-EUW",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/TvojPesFrodo-EUW": {
-    "EUW": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 61,
-      "source": "https://op.gg/lol/summoners/euw/TvojPesFrodo-EUW",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 61,
+        "source": "https://op.gg/lol/summoners/euw/TvojPesFrodo-EUW",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/Wildess-CHALL": {
-    "EUW": {
-      "tier": "Emerald",
-      "division": 3,
-      "lp": 92,
-      "source": "https://op.gg/lol/summoners/euw/Wildess-CHALL",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/lol/summoners/euw/Xamies-1400": {
-    "EUW": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/euw/Xamies-1400",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Emerald",
+        "division": 3,
+        "lp": 92,
+        "source": "https://op.gg/lol/summoners/euw/Wildess-CHALL",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/Zimna%20Kapitola-Zivot": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 450,
-      "source": "https://op.gg/lol/summoners/euw/Zimna%20Kapitola-Zivot",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 450,
+        "source": "https://op.gg/lol/summoners/euw/Zimna%20Kapitola-Zivot",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/Zugzwang-1E4": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 268,
-      "source": "https://op.gg/lol/summoners/euw/Zugzwang-1E4",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 268,
+        "source": "https://op.gg/lol/summoners/euw/Zugzwang-1E4",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/a%20stepping%20stone-Stein": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 1546,
-      "source": "https://op.gg/lol/summoners/euw/a%20stepping%20stone-Stein",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 1546,
+        "source": "https://op.gg/lol/summoners/euw/a%20stepping%20stone-Stein",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/failure-XDDDD": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 783,
-      "source": "https://op.gg/lol/summoners/euw/failure-XDDDD",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 783,
+        "source": "https://op.gg/lol/summoners/euw/failure-XDDDD",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/fil-1111": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 1000,
-      "source": "https://op.gg/lol/summoners/euw/fil-1111",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 1000,
+        "source": "https://op.gg/lol/summoners/euw/fil-1111",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/he%20slanders%20me-help": {
-    "EUW": {
-      "tier": "Gold",
-      "division": 2,
-      "lp": 95,
-      "source": "https://op.gg/lol/summoners/euw/he%20slanders%20me-help",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Gold",
+        "division": 2,
+        "lp": 95,
+        "source": "https://op.gg/lol/summoners/euw/he%20slanders%20me-help",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/lol/summoners/euw/no%20i%20dont-frfr": {
-    "EUW": {
-      "tier": "Platinum",
-      "division": 1,
-      "lp": 36,
-      "source": "https://op.gg/lol/summoners/euw/no%20i%20dont-frfr",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/nl/lol/summoners/eune/Andiskáč-EUNE": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/Andisk%C3%A1%C4%8D-EUNE",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://op.gg/nl/lol/summoners/euw/Kapitán%20Danko-SNS": {
-    "EUW": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/euw/Kapit%C3%A1n%20Danko-SNS",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Platinum",
+        "division": 1,
+        "lp": 36,
+        "source": "https://op.gg/lol/summoners/euw/no%20i%20dont-frfr",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://op.gg/nl/lol/summoners/euw/Vajko-EUW": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 636,
-      "source": "https://op.gg/lol/summoners/euw/Vajko-EUW",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 636,
+        "source": "https://op.gg/lol/summoners/euw/Vajko-EUW",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/110%20white-xdd/overview": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 2,
-      "lp": 86,
-      "source": "https://op.gg/lol/summoners/eune/110%20white-xdd",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 2,
+        "lp": 86,
+        "source": "https://op.gg/lol/summoners/eune/110%20white-xdd",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/124124-66666/overview": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 3,
-      "lp": 53,
-      "source": "https://op.gg/lol/summoners/eune/124124-66666",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 3,
+        "lp": 53,
+        "source": "https://op.gg/lol/summoners/eune/124124-66666",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/ar1an85-eune/overview": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 2,
-      "lp": 19,
-      "source": "https://op.gg/lol/summoners/eune/ar1an85-eune",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 2,
+        "lp": 19,
+        "source": "https://op.gg/lol/summoners/eune/ar1an85-eune",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/brutalized-5821/overview": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 41,
-      "source": "https://op.gg/lol/summoners/eune/brutalized-5821",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 4,
+        "lp": 41,
+        "source": "https://op.gg/lol/summoners/eune/brutalized-5821",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/daemon-7525/overview": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 3,
-      "lp": 53,
-      "source": "https://op.gg/lol/summoners/eune/daemon-7525",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 3,
+        "lp": 53,
+        "source": "https://op.gg/lol/summoners/eune/daemon-7525",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/denyz441-3133/overview": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 3,
-      "lp": 42,
-      "source": "https://op.gg/lol/summoners/eune/denyz441-3133",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 3,
+        "lp": 42,
+        "source": "https://op.gg/lol/summoners/eune/denyz441-3133",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/divokymisi-6969/overview": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 3,
-      "lp": 73,
-      "source": "https://op.gg/lol/summoners/eune/divokymisi-6969",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 3,
+        "lp": 73,
+        "source": "https://op.gg/lol/summoners/eune/divokymisi-6969",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/emko-6985/overview": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 32,
-      "source": "https://op.gg/lol/summoners/eune/emko-6985",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 32,
+        "source": "https://op.gg/lol/summoners/eune/emko-6985",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/f4llex-6694/overview": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 4,
-      "lp": 46,
-      "source": "https://op.gg/lol/summoners/eune/f4llex-6694",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 4,
+        "lp": 46,
+        "source": "https://op.gg/lol/summoners/eune/f4llex-6694",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/fogy-8998/overview": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 1,
-      "lp": 73,
-      "source": "https://op.gg/lol/summoners/eune/fogy-8998",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 1,
+        "lp": 73,
+        "source": "https://op.gg/lol/summoners/eune/fogy-8998",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/hahahahahahahaha-haha1/overview": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 3,
-      "lp": 43,
-      "source": "https://op.gg/lol/summoners/eune/hahahahahahahaha-haha1",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 3,
+        "lp": 43,
+        "source": "https://op.gg/lol/summoners/eune/hahahahahahahaha-haha1",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/iamavenger-eune/overview": {
-    "EUNE": {
-      "tier": "Iron",
-      "division": 1,
-      "lp": 24,
-      "source": "https://op.gg/lol/summoners/eune/iamavenger-eune",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Iron",
+        "division": 1,
+        "lp": 24,
+        "source": "https://op.gg/lol/summoners/eune/iamavenger-eune",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/imgonagetyourass-eune/overview": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 1,
-      "lp": 60,
-      "source": "https://op.gg/lol/summoners/eune/imgonagetyourass-eune",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://u.gg/lol/profile/eun1/ipko-kokod/overview": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/ipko-kokod",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 1,
+        "lp": 60,
+        "source": "https://op.gg/lol/summoners/eune/imgonagetyourass-eune",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/lukas-jng/overview": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 3,
-      "lp": 11,
-      "source": "https://op.gg/lol/summoners/eune/lukas-jng",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 3,
+        "lp": 11,
+        "source": "https://op.gg/lol/summoners/eune/lukas-jng",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/m413j-eune/overview": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 2,
-      "lp": 98,
-      "source": "https://op.gg/lol/summoners/eune/m413j-eune",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 2,
+        "lp": 98,
+        "source": "https://op.gg/lol/summoners/eune/m413j-eune",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/malik-pes/overview": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 4,
-      "lp": 91,
-      "source": "https://op.gg/lol/summoners/eune/malik-pes",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 4,
+        "lp": 91,
+        "source": "https://op.gg/lol/summoners/eune/malik-pes",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/mejsr23-9846/overview": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 1,
-      "lp": 36,
-      "source": "https://op.gg/lol/summoners/eune/mejsr23-9846",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 1,
+        "lp": 36,
+        "source": "https://op.gg/lol/summoners/eune/mejsr23-9846",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/nabuchany%20riško-666/overview": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 3,
-      "lp": 71,
-      "source": "https://op.gg/lol/summoners/eune/nabuchany%20ri%C5%A1ko-666",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 3,
+        "lp": 71,
+        "source": "https://op.gg/lol/summoners/eune/nabuchany%20ri%C5%A1ko-666",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/plosky-0909/overview": {
-    "EUNE": {
-      "tier": "Iron",
-      "division": 1,
-      "lp": 63,
-      "source": "https://op.gg/lol/summoners/eune/plosky-0909",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Iron",
+        "division": 1,
+        "lp": 63,
+        "source": "https://op.gg/lol/summoners/eune/plosky-0909",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/prosteriso-eune/overview": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 1,
-      "lp": 55,
-      "source": "https://op.gg/lol/summoners/eune/prosteriso-eune",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 1,
+        "lp": 55,
+        "source": "https://op.gg/lol/summoners/eune/prosteriso-eune",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/radekius-radek/overview": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 59,
-      "source": "https://op.gg/lol/summoners/eune/radekius-radek",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 59,
+        "source": "https://op.gg/lol/summoners/eune/radekius-radek",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/rangikubyakuya-eune/overview": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 3,
-      "lp": 68,
-      "source": "https://op.gg/lol/summoners/eune/rangikubyakuya-eune",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 3,
+        "lp": 68,
+        "source": "https://op.gg/lol/summoners/eune/rangikubyakuya-eune",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/rfrmdzbojo-eune/overview": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 53,
-      "source": "https://op.gg/lol/summoners/eune/rfrmdzbojo-eune",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 53,
+        "source": "https://op.gg/lol/summoners/eune/rfrmdzbojo-eune",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/shufh-8576/overview": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 38,
-      "source": "https://op.gg/lol/summoners/eune/shufh-8576",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 4,
+        "lp": 38,
+        "source": "https://op.gg/lol/summoners/eune/shufh-8576",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/trent-jwrld/overview": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 1,
-      "lp": 54,
-      "source": "https://op.gg/lol/summoners/eune/trent-jwrld",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 1,
+        "lp": 54,
+        "source": "https://op.gg/lol/summoners/eune/trent-jwrld",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/verteti-eune/overview": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 4,
-      "lp": 60,
-      "source": "https://op.gg/lol/summoners/eune/verteti-eune",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 4,
+        "lp": 60,
+        "source": "https://op.gg/lol/summoners/eune/verteti-eune",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/vertetis-eune/overview": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 66,
-      "source": "https://op.gg/lol/summoners/eune/vertetis-eune",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 66,
+        "source": "https://op.gg/lol/summoners/eune/vertetis-eune",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://u.gg/lol/profile/eun1/youhaveawtysmxdx-euned/overview": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 1,
-      "lp": 54,
-      "source": "https://op.gg/lol/summoners/eune/youhaveawtysmxdx-euned",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 1,
+        "lp": 54,
+        "source": "https://op.gg/lol/summoners/eune/youhaveawtysmxdx-euned",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.deeplol.gg/summoner/eun/Kelpinka-EUNE": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 403,
-      "source": "https://op.gg/lol/summoners/eune/Kelpinka-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 403,
+        "source": "https://op.gg/lol/summoners/eune/Kelpinka-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.deeplol.gg/summoner/eun/bug-bambi": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 3,
-      "lp": 34,
-      "source": "https://op.gg/lol/summoners/eune/bug-bambi",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://www.deeplol.gg/summoner/eun/wannasmile-win": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/wannasmile-win",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 3,
+        "lp": 34,
+        "source": "https://op.gg/lol/summoners/eune/bug-bambi",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.deeplol.gg/summoner/euw/Bernkastel-EUWWW": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 254,
-      "source": "https://op.gg/lol/summoners/euw/Bernkastel-EUWWW",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 254,
+        "source": "https://op.gg/lol/summoners/euw/Bernkastel-EUWWW",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.deeplol.gg/summoner/euw/bambi-sigma": {
-    "EUW": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 45,
-      "source": "https://op.gg/lol/summoners/euw/bambi-sigma",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 45,
+        "source": "https://op.gg/lol/summoners/euw/bambi-sigma",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.deeplol.gg/summoner/euw/wannasm1le-blue": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 1219,
-      "source": "https://op.gg/lol/summoners/euw/wannasm1le-blue",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 1219,
+        "source": "https://op.gg/lol/summoners/euw/wannasm1le-blue",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/%C5%A0por4k-4330": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 73,
-      "source": "https://op.gg/lol/summoners/eune/%C5%A0por4k-4330",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 73,
+        "source": "https://op.gg/lol/summoners/eune/%C5%A0por4k-4330",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/%E8%8C%A8%E3%81%AE%E8%B6%B3%E3%81%AE%E7%A5%9E-gigi": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 4,
-      "lp": 28,
-      "source": "https://op.gg/lol/summoners/eune/%E8%8C%A8%E3%81%AE%E8%B6%B3%E3%81%AE%E7%A5%9E-gigi",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 4,
+        "lp": 28,
+        "source": "https://op.gg/lol/summoners/eune/%E8%8C%A8%E3%81%AE%E8%B6%B3%E3%81%AE%E7%A5%9E-gigi",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/0L1V3R9-EUNE": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 91,
-      "source": "https://op.gg/lol/summoners/eune/0L1V3R9-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 91,
+        "source": "https://op.gg/lol/summoners/eune/0L1V3R9-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/123mnml-8819": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 2,
-      "lp": 23,
-      "source": "https://op.gg/lol/summoners/eune/123mnml-8819",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 2,
+        "lp": 23,
+        "source": "https://op.gg/lol/summoners/eune/123mnml-8819",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/APX-437": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 1,
-      "lp": 21,
-      "source": "https://op.gg/lol/summoners/eune/APX-437",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 1,
+        "lp": 21,
+        "source": "https://op.gg/lol/summoners/eune/APX-437",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Akar1Watanabe-EUNE": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 2,
-      "lp": 29,
-      "source": "https://op.gg/lol/summoners/eune/Akar1Watanabe-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 2,
+        "lp": 29,
+        "source": "https://op.gg/lol/summoners/eune/Akar1Watanabe-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Akeez1cek-GOAT": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 4,
-      "lp": 10,
-      "source": "https://op.gg/lol/summoners/eune/Akeez1cek-GOAT",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 4,
+        "lp": 10,
+        "source": "https://op.gg/lol/summoners/eune/Akeez1cek-GOAT",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Akvarius-EUNE": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 1,
-      "lp": 20,
-      "source": "https://op.gg/lol/summoners/eune/Akvarius-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 1,
+        "lp": 20,
+        "source": "https://op.gg/lol/summoners/eune/Akvarius-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Alcoh0l+abuser-VODKA": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 2,
-      "lp": 82,
-      "source": "https://op.gg/lol/summoners/eune/Alcoh0l%20abuser-VODKA",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 2,
+        "lp": 82,
+        "source": "https://op.gg/lol/summoners/eune/Alcoh0l%20abuser-VODKA",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/AmBizd-OTHER": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 1,
-      "lp": 41,
-      "source": "https://op.gg/lol/summoners/eune/AmBizd-OTHER",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 1,
+        "lp": 41,
+        "source": "https://op.gg/lol/summoners/eune/AmBizd-OTHER",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/AnTi-YONE": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 928,
-      "source": "https://op.gg/lol/summoners/eune/AnTi-YONE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 928,
+        "source": "https://op.gg/lol/summoners/eune/AnTi-YONE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Andomiz123456-EUNE": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 1,
-      "lp": 11,
-      "source": "https://op.gg/lol/summoners/eune/Andomiz123456-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 1,
+        "lp": 11,
+        "source": "https://op.gg/lol/summoners/eune/Andomiz123456-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Asiandriver-검둥이": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 2,
-      "lp": 86,
-      "source": "https://op.gg/lol/summoners/eune/Asiandriver-%EA%B2%80%EB%91%A5%EC%9D%B4",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 2,
+        "lp": 86,
+        "source": "https://op.gg/lol/summoners/eune/Asiandriver-%EA%B2%80%EB%91%A5%EC%9D%B4",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Atreusko-1112": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 2,
-      "lp": 37,
-      "source": "https://op.gg/lol/summoners/eune/Atreusko-1112",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 2,
+        "lp": 37,
+        "source": "https://op.gg/lol/summoners/eune/Atreusko-1112",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Avarita-RI673": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 45,
-      "source": "https://op.gg/lol/summoners/eune/Avarita-RI673",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 45,
+        "source": "https://op.gg/lol/summoners/eune/Avarita-RI673",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/AyCeeAyBee-1312": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 90,
-      "source": "https://op.gg/lol/summoners/eune/AyCeeAyBee-1312",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 90,
+        "source": "https://op.gg/lol/summoners/eune/AyCeeAyBee-1312",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Benok-BRANO": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 4,
-      "lp": 94,
-      "source": "https://op.gg/lol/summoners/eune/Benok-BRANO",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 4,
+        "lp": 94,
+        "source": "https://op.gg/lol/summoners/eune/Benok-BRANO",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Bonnet+Bleu-4444": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 3,
-      "lp": 40,
-      "source": "https://op.gg/lol/summoners/eune/Bonnet%20Bleu-4444",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 3,
+        "lp": 40,
+        "source": "https://op.gg/lol/summoners/eune/Bonnet%20Bleu-4444",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Captain+Me-4487": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 53,
-      "source": "https://op.gg/lol/summoners/eune/Captain%20Me-4487",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 53,
+        "source": "https://op.gg/lol/summoners/eune/Captain%20Me-4487",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/CuteDolphin-cute": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 1,
-      "lp": 94,
-      "source": "https://op.gg/lol/summoners/eune/CuteDolphin-cute",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 1,
+        "lp": 94,
+        "source": "https://op.gg/lol/summoners/eune/CuteDolphin-cute",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/DART-TOPJG": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 40,
-      "source": "https://op.gg/lol/summoners/eune/DART-TOPJG",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 4,
+        "lp": 40,
+        "source": "https://op.gg/lol/summoners/eune/DART-TOPJG",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/DODINO999-EUNE": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 1,
-      "lp": 11,
-      "source": "https://op.gg/lol/summoners/eune/DODINO999-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 1,
+        "lp": 11,
+        "source": "https://op.gg/lol/summoners/eune/DODINO999-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/DanielZapadakov-Bomba": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 2,
-      "lp": 13,
-      "source": "https://op.gg/lol/summoners/eune/DanielZapadakov-Bomba",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 2,
+        "lp": 13,
+        "source": "https://op.gg/lol/summoners/eune/DanielZapadakov-Bomba",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Deragoner-lol": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 65,
-      "source": "https://op.gg/lol/summoners/eune/Deragoner-lol",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 65,
+        "source": "https://op.gg/lol/summoners/eune/Deragoner-lol",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/DrixxV2-3186": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 99,
-      "source": "https://op.gg/lol/summoners/eune/DrixxV2-3186",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 99,
+        "source": "https://op.gg/lol/summoners/eune/DrixxV2-3186",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Elkrabyk-EUNE": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 43,
-      "source": "https://op.gg/lol/summoners/eune/Elkrabyk-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 43,
+        "source": "https://op.gg/lol/summoners/eune/Elkrabyk-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Er2k-3001": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 1,
-      "lp": 17,
-      "source": "https://op.gg/lol/summoners/eune/Er2k-3001",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 1,
+        "lp": 17,
+        "source": "https://op.gg/lol/summoners/eune/Er2k-3001",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Faveb55-1671": {
-    "EUNE": {
-      "tier": "Iron",
-      "division": 2,
-      "lp": 95,
-      "source": "https://op.gg/lol/summoners/eune/Faveb55-1671",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Iron",
+        "division": 2,
+        "lp": 95,
+        "source": "https://op.gg/lol/summoners/eune/Faveb55-1671",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Foid+Annihilator-KUSH": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 3,
-      "lp": 40,
-      "source": "https://op.gg/lol/summoners/eune/Foid%20Annihilator-KUSH",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 3,
+        "lp": 40,
+        "source": "https://op.gg/lol/summoners/eune/Foid%20Annihilator-KUSH",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Frags-LlMP": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 4,
-      "lp": 0,
-      "source": "https://op.gg/lol/summoners/eune/Frags-LlMP",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 4,
+        "lp": 0,
+        "source": "https://op.gg/lol/summoners/eune/Frags-LlMP",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Fresbee-6007": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 2,
-      "lp": 85,
-      "source": "https://op.gg/lol/summoners/eune/Fresbee-6007",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 2,
+        "lp": 85,
+        "source": "https://op.gg/lol/summoners/eune/Fresbee-6007",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Garakan-EUNE": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 3,
-      "lp": 8,
-      "source": "https://op.gg/lol/summoners/eune/Garakan-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 3,
+        "lp": 8,
+        "source": "https://op.gg/lol/summoners/eune/Garakan-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/GenjiBossIsVibin-BRUH": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 72,
-      "source": "https://op.gg/lol/summoners/eune/GenjiBossIsVibin-BRUH",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 72,
+        "source": "https://op.gg/lol/summoners/eune/GenjiBossIsVibin-BRUH",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/GumBoSK-EUNE": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 1,
-      "lp": 28,
-      "source": "https://op.gg/lol/summoners/eune/GumBoSK-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 1,
+        "lp": 28,
+        "source": "https://op.gg/lol/summoners/eune/GumBoSK-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Guser-7862": {
-    "EUNE": {
-      "tier": "Iron",
-      "division": 1,
-      "lp": 99,
-      "source": "https://op.gg/lol/summoners/eune/Guser-7862",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Iron",
+        "division": 1,
+        "lp": 99,
+        "source": "https://op.gg/lol/summoners/eune/Guser-7862",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/HE+CANCELLED+IT-2104": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 1,
-      "lp": 24,
-      "source": "https://op.gg/lol/summoners/eune/HE%20CANCELLED%20IT-2104",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://www.leagueofgraphs.com/summoner/eune/Hogrut2223-EUNE": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/Hogrut2223-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 1,
+        "lp": 24,
+        "source": "https://op.gg/lol/summoners/eune/HE%20CANCELLED%20IT-2104",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Hook+King-MISS": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 95,
-      "source": "https://op.gg/lol/summoners/eune/Hook%20King-MISS",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 95,
+        "source": "https://op.gg/lol/summoners/eune/Hook%20King-MISS",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/IAmStereo-MID": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 68,
-      "source": "https://op.gg/lol/summoners/eune/IAmStereo-MID",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 4,
+        "lp": 68,
+        "source": "https://op.gg/lol/summoners/eune/IAmStereo-MID",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/ILoveGothMommies-Adict": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 3,
-      "lp": 26,
-      "source": "https://op.gg/lol/summoners/eune/ILoveGothMommies-Adict",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 3,
+        "lp": 26,
+        "source": "https://op.gg/lol/summoners/eune/ILoveGothMommies-Adict",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/INTInNGMACHINE-INTE": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 2,
-      "lp": 95,
-      "source": "https://op.gg/lol/summoners/eune/INTInNGMACHINE-INTE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 2,
+        "lp": 95,
+        "source": "https://op.gg/lol/summoners/eune/INTInNGMACHINE-INTE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Jakkirose-EUNE": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 1,
-      "lp": 85,
-      "source": "https://op.gg/lol/summoners/eune/Jakkirose-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 1,
+        "lp": 85,
+        "source": "https://op.gg/lol/summoners/eune/Jakkirose-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Jocelyn+FIores-XXXXX": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 320,
-      "source": "https://op.gg/lol/summoners/eune/Jocelyn%20FIores-XXXXX",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 320,
+        "source": "https://op.gg/lol/summoners/eune/Jocelyn%20FIores-XXXXX",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/JojovecSK-EUNE": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 2,
-      "lp": 29,
-      "source": "https://op.gg/lol/summoners/eune/JojovecSK-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 2,
+        "lp": 29,
+        "source": "https://op.gg/lol/summoners/eune/JojovecSK-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Juan0sz-Pupek": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 2,
-      "lp": 13,
-      "source": "https://op.gg/lol/summoners/eune/Juan0sz-Pupek",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 2,
+        "lp": 13,
+        "source": "https://op.gg/lol/summoners/eune/Juan0sz-Pupek",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Keelahoy-SVK": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 3,
-      "lp": 61,
-      "source": "https://op.gg/lol/summoners/eune/Keelahoy-SVK",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 3,
+        "lp": 61,
+        "source": "https://op.gg/lol/summoners/eune/Keelahoy-SVK",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Kensus-EUNE": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 1,
-      "lp": 49,
-      "source": "https://op.gg/lol/summoners/eune/Kensus-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 1,
+        "lp": 49,
+        "source": "https://op.gg/lol/summoners/eune/Kensus-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Keystone-9418": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 32,
-      "source": "https://op.gg/lol/summoners/eune/Keystone-9418",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 32,
+        "source": "https://op.gg/lol/summoners/eune/Keystone-9418",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Kherazael-khera": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 5,
-      "source": "https://op.gg/lol/summoners/eune/Kherazael-khera",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://www.leagueofgraphs.com/summoner/eune/Ki114You-EUNE": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/Ki114You-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 5,
+        "source": "https://op.gg/lol/summoners/eune/Kherazael-khera",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Kokushibo-YOOO": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 3,
-      "lp": 15,
-      "source": "https://op.gg/lol/summoners/eune/Kokushibo-YOOO",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 3,
+        "lp": 15,
+        "source": "https://op.gg/lol/summoners/eune/Kokushibo-YOOO",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/KopemLoptu-9999": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 1,
-      "source": "https://op.gg/lol/summoners/eune/KopemLoptu-9999",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 1,
+        "source": "https://op.gg/lol/summoners/eune/KopemLoptu-9999",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Kurací-EUNE": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 72,
-      "source": "https://op.gg/lol/summoners/eune/Kurac%C3%AD-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 72,
+        "source": "https://op.gg/lol/summoners/eune/Kurac%C3%AD-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Kyntrix+RC-2b4u": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 3,
-      "lp": 51,
-      "source": "https://op.gg/lol/summoners/eune/Kyntrix%20RC-2b4u",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 3,
+        "lp": 51,
+        "source": "https://op.gg/lol/summoners/eune/Kyntrix%20RC-2b4u",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/L69-EUNE": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 84,
-      "source": "https://op.gg/lol/summoners/eune/L69-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 84,
+        "source": "https://op.gg/lol/summoners/eune/L69-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/LIDER+SK-EUNE": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 1,
-      "lp": 15,
-      "source": "https://op.gg/lol/summoners/eune/LIDER%20SK-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 1,
+        "lp": 15,
+        "source": "https://op.gg/lol/summoners/eune/LIDER%20SK-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Lemario0s-2200": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 81,
-      "source": "https://op.gg/lol/summoners/eune/Lemario0s-2200",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 81,
+        "source": "https://op.gg/lol/summoners/eune/Lemario0s-2200",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Lethal%20Babka-EUNE": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 1,
-      "lp": 59,
-      "source": "https://op.gg/lol/summoners/eune/Lethal%20Babka-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 1,
+        "lp": 59,
+        "source": "https://op.gg/lol/summoners/eune/Lethal%20Babka-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/LiL+Peepツ-666": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 81,
-      "source": "https://op.gg/lol/summoners/eune/LiL%20Peep%E3%83%84-666",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 81,
+        "source": "https://op.gg/lol/summoners/eune/LiL%20Peep%E3%83%84-666",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Lidl+boy-EUNE": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 1,
-      "lp": 71,
-      "source": "https://op.gg/lol/summoners/eune/Lidl%20boy-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 1,
+        "lp": 71,
+        "source": "https://op.gg/lol/summoners/eune/Lidl%20boy-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/MATIKTATIKOS-MATIK": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 4,
-      "lp": 68,
-      "source": "https://op.gg/lol/summoners/eune/MATIKTATIKOS-MATIK",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 4,
+        "lp": 68,
+        "source": "https://op.gg/lol/summoners/eune/MATIKTATIKOS-MATIK",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/MURSO-BJY": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 2,
-      "lp": 2,
-      "source": "https://op.gg/lol/summoners/eune/MURSO-BJY",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 2,
+        "lp": 2,
+        "source": "https://op.gg/lol/summoners/eune/MURSO-BJY",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/MYFRAUD-RAT": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 3,
-      "lp": 81,
-      "source": "https://op.gg/lol/summoners/eune/MYFRAUD-RAT",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 3,
+        "lp": 81,
+        "source": "https://op.gg/lol/summoners/eune/MYFRAUD-RAT",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Maransk-8322": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 20,
-      "source": "https://op.gg/lol/summoners/eune/Maransk-8322",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://www.leagueofgraphs.com/summoner/eune/MarlboroGold-0704": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/MarlboroGold-0704",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 20,
+        "source": "https://op.gg/lol/summoners/eune/Maransk-8322",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Menii69-EUNE": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 57,
-      "source": "https://op.gg/lol/summoners/eune/Menii69-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 57,
+        "source": "https://op.gg/lol/summoners/eune/Menii69-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Merdyy-5336": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 37,
-      "source": "https://op.gg/lol/summoners/eune/Merdyy-5336",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 37,
+        "source": "https://op.gg/lol/summoners/eune/Merdyy-5336",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/MerelyAJester19-Shaco": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 94,
-      "source": "https://op.gg/lol/summoners/eune/MerelyAJester19-Shaco",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 94,
+        "source": "https://op.gg/lol/summoners/eune/MerelyAJester19-Shaco",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Mis0o-Mis0o": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 3,
-      "lp": 70,
-      "source": "https://op.gg/lol/summoners/eune/Mis0o-Mis0o",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 3,
+        "lp": 70,
+        "source": "https://op.gg/lol/summoners/eune/Mis0o-Mis0o",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/MissedSmite-141": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 4,
-      "lp": 6,
-      "source": "https://op.gg/lol/summoners/eune/MissedSmite-141",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://www.leagueofgraphs.com/summoner/eune/Niceboy-9002": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/Niceboy-9002",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 4,
+        "lp": 6,
+        "source": "https://op.gg/lol/summoners/eune/MissedSmite-141",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Odaruful-55406": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 2,
-      "lp": 50,
-      "source": "https://op.gg/lol/summoners/eune/Odaruful-55406",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 2,
+        "lp": 50,
+        "source": "https://op.gg/lol/summoners/eune/Odaruful-55406",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Orange-Ginga": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 53,
-      "source": "https://op.gg/lol/summoners/eune/Orange-Ginga",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 4,
+        "lp": 53,
+        "source": "https://op.gg/lol/summoners/eune/Orange-Ginga",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/OsupSi-KKT": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 1,
-      "lp": 7,
-      "source": "https://op.gg/lol/summoners/eune/OsupSi-KKT",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 1,
+        "lp": 7,
+        "source": "https://op.gg/lol/summoners/eune/OsupSi-KKT",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/P%C3%A1n+Slota-garda": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 11,
-      "source": "https://op.gg/lol/summoners/eune/P%C3%A1n%20Slota-garda",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 4,
+        "lp": 11,
+        "source": "https://op.gg/lol/summoners/eune/P%C3%A1n%20Slota-garda",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/PECKA-11111": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 3,
-      "lp": 34,
-      "source": "https://op.gg/lol/summoners/eune/PECKA-11111",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://www.leagueofgraphs.com/summoner/eune/PaintAndGames-1224": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/PaintAndGames-1224",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 3,
+        "lp": 34,
+        "source": "https://op.gg/lol/summoners/eune/PECKA-11111",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/PantyNaDverach-ano": {
-    "EUNE": {
-      "tier": "Iron",
-      "division": 1,
-      "lp": 61,
-      "source": "https://op.gg/lol/summoners/eune/PantyNaDverach-ano",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Iron",
+        "division": 1,
+        "lp": 61,
+        "source": "https://op.gg/lol/summoners/eune/PantyNaDverach-ano",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Pappaa-caume": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 3,
-      "lp": 95,
-      "source": "https://op.gg/lol/summoners/eune/Pappaa-caume",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 3,
+        "lp": 95,
+        "source": "https://op.gg/lol/summoners/eune/Pappaa-caume",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Patryzz-2908N": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 55,
-      "source": "https://op.gg/lol/summoners/eune/Patryzz-2908N",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 55,
+        "source": "https://op.gg/lol/summoners/eune/Patryzz-2908N",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Postrek+Záhrad-MEDZI": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 2,
-      "lp": 49,
-      "source": "https://op.gg/lol/summoners/eune/Postrek%20Z%C3%A1hrad-MEDZI",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://www.leagueofgraphs.com/summoner/eune/Povedz+loď-5783": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/Povedz%20lo%C4%8F-5783",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 2,
+        "lp": 49,
+        "source": "https://op.gg/lol/summoners/eune/Postrek%20Z%C3%A1hrad-MEDZI",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Pravitko-1035": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 1,
-      "lp": 58,
-      "source": "https://op.gg/lol/summoners/eune/Pravitko-1035",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 1,
+        "lp": 58,
+        "source": "https://op.gg/lol/summoners/eune/Pravitko-1035",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/ProjectWindrise-EUNE": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 3,
-      "lp": 60,
-      "source": "https://op.gg/lol/summoners/eune/ProjectWindrise-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 3,
+        "lp": 60,
+        "source": "https://op.gg/lol/summoners/eune/ProjectWindrise-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Rakgalild-EUNE": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 1,
-      "lp": 35,
-      "source": "https://op.gg/lol/summoners/eune/Rakgalild-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 1,
+        "lp": 35,
+        "source": "https://op.gg/lol/summoners/eune/Rakgalild-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Raky084-EUNE": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 4,
-      "lp": 0,
-      "source": "https://op.gg/lol/summoners/eune/Raky084-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 4,
+        "lp": 0,
+        "source": "https://op.gg/lol/summoners/eune/Raky084-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/RebeccazMcB-EUNE": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 1,
-      "lp": 60,
-      "source": "https://op.gg/lol/summoners/eune/RebeccazMcB-EUNE",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://www.leagueofgraphs.com/summoner/eune/Reci-tenge": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/Reci-tenge",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 1,
+        "lp": 60,
+        "source": "https://op.gg/lol/summoners/eune/RebeccazMcB-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Ri3kashii-EUNE": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 4,
-      "lp": 53,
-      "source": "https://op.gg/lol/summoners/eune/Ri3kashii-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 4,
+        "lp": 53,
+        "source": "https://op.gg/lol/summoners/eune/Ri3kashii-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Robik21-EUNE": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 3,
-      "lp": 64,
-      "source": "https://op.gg/lol/summoners/eune/Robik21-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 3,
+        "lp": 64,
+        "source": "https://op.gg/lol/summoners/eune/Robik21-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Roztek-8426": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 1,
-      "lp": 48,
-      "source": "https://op.gg/lol/summoners/eune/Roztek-8426",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 1,
+        "lp": 48,
+        "source": "https://op.gg/lol/summoners/eune/Roztek-8426",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/SH1DENN-PLESK": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 1002,
-      "source": "https://op.gg/lol/summoners/eune/SH1DENN-PLESK",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 1032,
+        "source": "https://op.gg/lol/summoners/eune/SH1DENN-PLESK",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/SHARIZZ-0AIM": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 77,
-      "source": "https://op.gg/lol/summoners/eune/SHARIZZ-0AIM",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 77,
+        "source": "https://op.gg/lol/summoners/eune/SHARIZZ-0AIM",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/SHirak23-PIWO": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 74,
-      "source": "https://op.gg/lol/summoners/eune/SHirak23-PIWO",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://www.leagueofgraphs.com/summoner/eune/Sajmonk00-JANUS": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/Sajmonk00-JANUS",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 74,
+        "source": "https://op.gg/lol/summoners/eune/SHirak23-PIWO",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/SaltySamurai69-EUNE?": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 3,
-      "lp": 76,
-      "source": "https://op.gg/lol/summoners/eune/SaltySamurai69-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 3,
+        "lp": 76,
+        "source": "https://op.gg/lol/summoners/eune/SaltySamurai69-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Schizofrenik-skap": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 94,
-      "source": "https://op.gg/lol/summoners/eune/Schizofrenik-skap",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 94,
+        "source": "https://op.gg/lol/summoners/eune/Schizofrenik-skap",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/SenmeGAXD-GOWNO": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 19,
-      "source": "https://op.gg/lol/summoners/eune/SenmeGAXD-GOWNO",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 19,
+        "source": "https://op.gg/lol/summoners/eune/SenmeGAXD-GOWNO",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Shaise-EUNE": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 131,
-      "source": "https://op.gg/lol/summoners/eune/Shaise-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 131,
+        "source": "https://op.gg/lol/summoners/eune/Shaise-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Siberia-KAJ88": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 3,
-      "lp": 51,
-      "source": "https://op.gg/lol/summoners/eune/Siberia-KAJ88",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 3,
+        "lp": 51,
+        "source": "https://op.gg/lol/summoners/eune/Siberia-KAJ88",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Smrdiativajca-fact": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 4,
-      "lp": 96,
-      "source": "https://op.gg/lol/summoners/eune/Smrdiativajca-fact",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 4,
+        "lp": 96,
+        "source": "https://op.gg/lol/summoners/eune/Smrdiativajca-fact",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Snowie-NWM": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 19,
-      "source": "https://op.gg/lol/summoners/eune/Snowie-NWM",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 19,
+        "source": "https://op.gg/lol/summoners/eune/Snowie-NWM",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/SoMi-321": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 2,
-      "lp": 15,
-      "source": "https://op.gg/lol/summoners/eune/SoMi-321",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 2,
+        "lp": 15,
+        "source": "https://op.gg/lol/summoners/eune/SoMi-321",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Somniya-rory": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 2,
-      "lp": 50,
-      "source": "https://op.gg/lol/summoners/eune/Somniya-rory",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 2,
+        "lp": 50,
+        "source": "https://op.gg/lol/summoners/eune/Somniya-rory",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/StoleBaron-141": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 2,
-      "lp": 55,
-      "source": "https://op.gg/lol/summoners/eune/StoleBaron-141",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 2,
+        "lp": 55,
+        "source": "https://op.gg/lol/summoners/eune/StoleBaron-141",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/SweetBrunette-5304": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 33,
-      "source": "https://op.gg/lol/summoners/eune/SweetBrunette-5304",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 33,
+        "source": "https://op.gg/lol/summoners/eune/SweetBrunette-5304",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Tedovnik-EUNE": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 2,
-      "lp": 86,
-      "source": "https://op.gg/lol/summoners/eune/Tedovnik-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 2,
+        "lp": 86,
+        "source": "https://op.gg/lol/summoners/eune/Tedovnik-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Tommato+sauce-EUNE": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 13,
-      "source": "https://op.gg/lol/summoners/eune/Tommato%20sauce-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 13,
+        "source": "https://op.gg/lol/summoners/eune/Tommato%20sauce-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/TvojTatkoJakub3-EUNE": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 2,
-      "source": "https://op.gg/lol/summoners/eune/TvojTatkoJakub3-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 4,
+        "lp": 2,
+        "source": "https://op.gg/lol/summoners/eune/TvojTatkoJakub3-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/UZA+Martion-2222": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 507,
-      "source": "https://op.gg/lol/summoners/eune/UZA%20Martion-2222",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 507,
+        "source": "https://op.gg/lol/summoners/eune/UZA%20Martion-2222",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/UwU+Goliat1911-HSGOD/last-30-days": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 27,
-      "source": "https://op.gg/lol/summoners/eune/UwU%20Goliat1911-HSGOD",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 27,
+        "source": "https://op.gg/lol/summoners/eune/UwU%20Goliat1911-HSGOD",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/ValKom-L9XD": {
-    "EUNE": {
-      "tier": "Grandmaster",
-      "division": null,
-      "lp": 1281,
-      "source": "https://op.gg/lol/summoners/eune/ValKom-L9XD",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Grandmaster",
+        "division": null,
+        "lp": 1281,
+        "source": "https://op.gg/lol/summoners/eune/ValKom-L9XD",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Velkygunar-KKT": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 73,
-      "source": "https://op.gg/lol/summoners/eune/Velkygunar-KKT",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 73,
+        "source": "https://op.gg/lol/summoners/eune/Velkygunar-KKT",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/VifonkaForTheWin-DUSAN": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 47,
-      "source": "https://op.gg/lol/summoners/eune/VifonkaForTheWin-DUSAN",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 4,
+        "lp": 47,
+        "source": "https://op.gg/lol/summoners/eune/VifonkaForTheWin-DUSAN",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/VinceMasuka-MEOW": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 1,
-      "lp": 90,
-      "source": "https://op.gg/lol/summoners/eune/VinceMasuka-MEOW",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 1,
+        "lp": 90,
+        "source": "https://op.gg/lol/summoners/eune/VinceMasuka-MEOW",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Voyant-Chef": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 145,
-      "source": "https://op.gg/lol/summoners/eune/Voyant-Chef",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 145,
+        "source": "https://op.gg/lol/summoners/eune/Voyant-Chef",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Wil+I+Am+Brush-EUNE": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 864,
-      "source": "https://op.gg/lol/summoners/eune/Wil%20I%20Am%20Brush-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 864,
+        "source": "https://op.gg/lol/summoners/eune/Wil%20I%20Am%20Brush-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Woof-corgi": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 3,
-      "lp": 11,
-      "source": "https://op.gg/lol/summoners/eune/Woof-corgi",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 3,
+        "lp": 11,
+        "source": "https://op.gg/lol/summoners/eune/Woof-corgi",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/XDragonix-Zero": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 95,
-      "source": "https://op.gg/lol/summoners/eune/XDragonix-Zero",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 95,
+        "source": "https://op.gg/lol/summoners/eune/XDragonix-Zero",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Yodoch884-3946": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 4,
-      "lp": 65,
-      "source": "https://op.gg/lol/summoners/eune/Yodoch884-3946",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 4,
+        "lp": 65,
+        "source": "https://op.gg/lol/summoners/eune/Yodoch884-3946",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/Yvonnex-EUNE": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 34,
-      "source": "https://op.gg/lol/summoners/eune/Yvonnex-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 34,
+        "source": "https://op.gg/lol/summoners/eune/Yvonnex-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/ZabijakCiganov-6969": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 4,
-      "lp": 0,
-      "source": "https://op.gg/lol/summoners/eune/ZabijakCiganov-6969",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 4,
+        "lp": 0,
+        "source": "https://op.gg/lol/summoners/eune/ZabijakCiganov-6969",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/ZasranSK-EUNE": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 47,
-      "source": "https://op.gg/lol/summoners/eune/ZasranSK-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 47,
+        "source": "https://op.gg/lol/summoners/eune/ZasranSK-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/ZetK1w1-IntZz": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 2,
-      "lp": 70,
-      "source": "https://op.gg/lol/summoners/eune/ZetK1w1-IntZz",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 2,
+        "lp": 70,
+        "source": "https://op.gg/lol/summoners/eune/ZetK1w1-IntZz",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/andynr123-8499": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 4,
-      "lp": 80,
-      "source": "https://op.gg/lol/summoners/eune/andynr123-8499",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 4,
+        "lp": 80,
+        "source": "https://op.gg/lol/summoners/eune/andynr123-8499",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/aqia-AQIA": {
-    "EUNE": {
-      "tier": "Iron",
-      "division": 1,
-      "lp": 67,
-      "source": "https://op.gg/lol/summoners/eune/aqia-AQIA",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Iron",
+        "division": 1,
+        "lp": 67,
+        "source": "https://op.gg/lol/summoners/eune/aqia-AQIA",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/bezzys-LUBO": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 3,
-      "lp": 33,
-      "source": "https://op.gg/lol/summoners/eune/bezzys-LUBO",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://www.leagueofgraphs.com/summoner/eune/bigblackdavid-9965": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/bigblackdavid-9965",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 3,
+        "lp": 33,
+        "source": "https://op.gg/lol/summoners/eune/bezzys-LUBO",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/bol+to+iba+sen-DREAM": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 24,
-      "source": "https://op.gg/lol/summoners/eune/bol%20to%20iba%20sen-DREAM",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 24,
+        "source": "https://op.gg/lol/summoners/eune/bol%20to%20iba%20sen-DREAM",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/bruncise-best": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 4,
-      "lp": 82,
-      "source": "https://op.gg/lol/summoners/eune/bruncise-best",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 4,
+        "lp": 82,
+        "source": "https://op.gg/lol/summoners/eune/bruncise-best",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/chleba260-260": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 0,
-      "source": "https://op.gg/lol/summoners/eune/chleba260-260",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 0,
+        "source": "https://op.gg/lol/summoners/eune/chleba260-260",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/chleba261-MYAU": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 163,
-      "source": "https://op.gg/lol/summoners/eune/chleba261-MYAU",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 163,
+        "source": "https://op.gg/lol/summoners/eune/chleba261-MYAU",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/darth-12345": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 1,
-      "lp": 11,
-      "source": "https://op.gg/lol/summoners/eune/darth-12345",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 1,
+        "lp": 11,
+        "source": "https://op.gg/lol/summoners/eune/darth-12345",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/gamazer-svk": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 2,
-      "lp": 23,
-      "source": "https://op.gg/lol/summoners/eune/gamazer-svk",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 2,
+        "lp": 23,
+        "source": "https://op.gg/lol/summoners/eune/gamazer-svk",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/haha-SPK": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 88,
-      "source": "https://op.gg/lol/summoners/eune/haha-SPK",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://www.leagueofgraphs.com/summoner/eune/hellokittinka-EUNE": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/hellokittinka-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 88,
+        "source": "https://op.gg/lol/summoners/eune/haha-SPK",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/iwillgankurhole-80085": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 1,
-      "lp": 41,
-      "source": "https://op.gg/lol/summoners/eune/iwillgankurhole-80085",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://www.leagueofgraphs.com/summoner/eune/joskokoren123456-9663": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/joskokoren123456-9663",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 1,
+        "lp": 41,
+        "source": "https://op.gg/lol/summoners/eune/iwillgankurhole-80085",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/king%20of%20potkan-PRD": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 0,
-      "source": "https://op.gg/lol/summoners/eune/king%20of%20potkan-PRD",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 4,
+        "lp": 0,
+        "source": "https://op.gg/lol/summoners/eune/king%20of%20potkan-PRD",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/losing+is+a+myth-EUNE": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 23,
-      "source": "https://op.gg/lol/summoners/eune/losing%20is%20a%20myth-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 23,
+        "source": "https://op.gg/lol/summoners/eune/losing%20is%20a%20myth-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/macoslav39-5854": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 2,
-      "lp": 54,
-      "source": "https://op.gg/lol/summoners/eune/macoslav39-5854",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 2,
+        "lp": 54,
+        "source": "https://op.gg/lol/summoners/eune/macoslav39-5854",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/malfoi-EUNE": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 3,
-      "lp": 47,
-      "source": "https://op.gg/lol/summoners/eune/malfoi-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 3,
+        "lp": 47,
+        "source": "https://op.gg/lol/summoners/eune/malfoi-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/martkol-EUNE": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 7,
-      "source": "https://op.gg/lol/summoners/eune/martkol-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 7,
+        "source": "https://op.gg/lol/summoners/eune/martkol-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/matthewix-matej": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 375,
-      "source": "https://op.gg/lol/summoners/eune/matthewix-matej",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 375,
+        "source": "https://op.gg/lol/summoners/eune/matthewix-matej",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/monkeycek-6767": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 4,
-      "lp": 54,
-      "source": "https://op.gg/lol/summoners/eune/monkeycek-6767",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 4,
+        "lp": 54,
+        "source": "https://op.gg/lol/summoners/eune/monkeycek-6767",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/máš+oči+jako+kúň-EUNE": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 96,
-      "source": "https://op.gg/lol/summoners/eune/m%C3%A1%C5%A1%20o%C4%8Di%20jako%20k%C3%BA%C5%88-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 96,
+        "source": "https://op.gg/lol/summoners/eune/m%C3%A1%C5%A1%20o%C4%8Di%20jako%20k%C3%BA%C5%88-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/nenervuj+sa-PIJEM": {
-    "EUNE": {
-      "tier": "Master",
-      "division": null,
-      "lp": 456,
-      "source": "https://op.gg/lol/summoners/eune/nenervuj%20sa-PIJEM",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 456,
+        "source": "https://op.gg/lol/summoners/eune/nenervuj%20sa-PIJEM",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/period+lover-VLAD": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 2,
-      "lp": 20,
-      "source": "https://op.gg/lol/summoners/eune/period%20lover-VLAD",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 2,
+        "lp": 20,
+        "source": "https://op.gg/lol/summoners/eune/period%20lover-VLAD",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/profigot-EUNE": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 3,
-      "lp": 50,
-      "source": "https://op.gg/lol/summoners/eune/profigot-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 3,
+        "lp": 50,
+        "source": "https://op.gg/lol/summoners/eune/profigot-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/reref-2845": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 2,
-      "lp": 12,
-      "source": "https://op.gg/lol/summoners/eune/reref-2845",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 2,
+        "lp": 12,
+        "source": "https://op.gg/lol/summoners/eune/reref-2845",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/rfmrd+ItsRazerko-EUNE": {
-    "EUNE": {
-      "tier": "Emerald",
-      "division": 2,
-      "lp": 29,
-      "source": "https://op.gg/lol/summoners/eune/rfmrd%20ItsRazerko-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Emerald",
+        "division": 2,
+        "lp": 29,
+        "source": "https://op.gg/lol/summoners/eune/rfmrd%20ItsRazerko-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/roflangelo-gipsy": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 3,
-      "lp": 4,
-      "source": "https://op.gg/lol/summoners/eune/roflangelo-gipsy",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 3,
+        "lp": 4,
+        "source": "https://op.gg/lol/summoners/eune/roflangelo-gipsy",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/samo1103-EUNE": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 54,
-      "source": "https://op.gg/lol/summoners/eune/samo1103-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 54,
+        "source": "https://op.gg/lol/summoners/eune/samo1103-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/simi-BJY": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 89,
-      "source": "https://op.gg/lol/summoners/eune/simi-BJY",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 89,
+        "source": "https://op.gg/lol/summoners/eune/simi-BJY",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/skypi2-EUNE": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 4,
-      "lp": 26,
-      "source": "https://op.gg/lol/summoners/eune/skypi2-EUNE",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://www.leagueofgraphs.com/summoner/eune/t1m0154-EUNE": {
-    "EUNE": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/eune/t1m0154-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 4,
+        "lp": 26,
+        "source": "https://op.gg/lol/summoners/eune/skypi2-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/tackos5-EUNE": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 1,
-      "lp": 67,
-      "source": "https://op.gg/lol/summoners/eune/tackos5-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 1,
+        "lp": 78,
+        "source": "https://op.gg/lol/summoners/eune/tackos5-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/trapo%C5%A1ko-16008": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 4,
-      "lp": 0,
-      "source": "https://op.gg/lol/summoners/eune/trapo%C5%A1ko-16008",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 4,
+        "lp": 0,
+        "source": "https://op.gg/lol/summoners/eune/trapo%C5%A1ko-16008",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/ttracikax-jw999": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 3,
-      "lp": 89,
-      "source": "https://op.gg/lol/summoners/eune/ttracikax-jw999",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 3,
+        "lp": 89,
+        "source": "https://op.gg/lol/summoners/eune/ttracikax-jw999",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/uCx2-EUNE": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 67,
-      "source": "https://op.gg/lol/summoners/eune/uCx2-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 67,
+        "source": "https://op.gg/lol/summoners/eune/uCx2-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/vantap-9999": {
-    "EUNE": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 89,
-      "source": "https://op.gg/lol/summoners/eune/vantap-9999",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 89,
+        "source": "https://op.gg/lol/summoners/eune/vantap-9999",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/veromikaya-rawr": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 20,
-      "source": "https://op.gg/lol/summoners/eune/veromikaya-rawr",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 20,
+        "source": "https://op.gg/lol/summoners/eune/veromikaya-rawr",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/wwwwv-wwww": {
-    "EUNE": {
-      "tier": "Silver",
-      "division": 1,
-      "lp": 75,
-      "source": "https://op.gg/lol/summoners/eune/wwwwv-wwww",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Silver",
+        "division": 1,
+        "lp": 75,
+        "source": "https://op.gg/lol/summoners/eune/wwwwv-wwww",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/zitorak-8854": {
-    "EUNE": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 14,
-      "source": "https://op.gg/lol/summoners/eune/zitorak-8854",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 14,
+        "source": "https://op.gg/lol/summoners/eune/zitorak-8854",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/zoekilledyou-EUNE": {
-    "EUNE": {
-      "tier": "Bronze",
-      "division": 3,
-      "lp": 76,
-      "source": "https://op.gg/lol/summoners/eune/zoekilledyou-EUNE",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Bronze",
+        "division": 3,
+        "lp": 76,
+        "source": "https://op.gg/lol/summoners/eune/zoekilledyou-EUNE",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/eune/배나무xD-2987": {
-    "EUNE": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 57,
-      "source": "https://op.gg/lol/summoners/eune/%EB%B0%B0%EB%82%98%EB%AC%B4xD-2987",
-      "tracker": "OP.GG"
-    }
+    "EUNE": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 57,
+        "source": "https://op.gg/lol/summoners/eune/%EB%B0%B0%EB%82%98%EB%AC%B4xD-2987",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/euw/Ashy-COOK": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 291,
-      "source": "https://op.gg/lol/summoners/euw/Ashy-COOK",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 291,
+        "source": "https://op.gg/lol/summoners/euw/Ashy-COOK",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/euw/IAmStereo-EUW": {
-    "EUW": {
-      "tier": "Platinum",
-      "division": 3,
-      "lp": 29,
-      "source": "https://op.gg/lol/summoners/euw/IAmStereo-EUW",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Platinum",
+        "division": 3,
+        "lp": 29,
+        "source": "https://op.gg/lol/summoners/euw/IAmStereo-EUW",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/euw/JAS+employee-BJY": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 1,
-      "source": "https://op.gg/lol/summoners/euw/JAS%20employee-BJY",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://www.leagueofgraphs.com/summoner/euw/Jojovec123-EUW": {
-    "EUW": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/euw/Jojovec123-EUW",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://www.leagueofgraphs.com/summoner/euw/KOBESHINHO-KOBIE": {
-    "EUW": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/euw/KOBESHINHO-KOBIE",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 1,
+        "source": "https://op.gg/lol/summoners/euw/JAS%20employee-BJY",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/euw/MIATA+HUNTER-jggap": {
-    "EUW": {
-      "tier": "Platinum",
-      "division": 2,
-      "lp": 40,
-      "source": "https://op.gg/lol/summoners/euw/MIATA%20HUNTER-jggap",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Platinum",
+        "division": 2,
+        "lp": 40,
+        "source": "https://op.gg/lol/summoners/euw/MIATA%20HUNTER-jggap",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/euw/PancakesSK+-Pink": {
-    "EUW": {
-      "tier": "Gold",
-      "division": 3,
-      "lp": 45,
-      "source": "https://op.gg/lol/summoners/euw/PancakesSK%20-Pink",
-      "tracker": "OP.GG"
-    }
-  },
-  "https://www.leagueofgraphs.com/summoner/euw/Reci-3432": {
-    "EUW": {
-      "tier": "Unranked",
-      "division": null,
-      "lp": null,
-      "source": "https://op.gg/lol/summoners/euw/Reci-3432",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Gold",
+        "division": 3,
+        "lp": 45,
+        "source": "https://op.gg/lol/summoners/euw/PancakesSK%20-Pink",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-11"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/euw/Roronoa+Zoro-BOMBA": {
-    "EUW": {
-      "tier": "Emerald",
-      "division": 3,
-      "lp": 36,
-      "source": "https://op.gg/lol/summoners/euw/Roronoa%20Zoro-BOMBA",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Emerald",
+        "division": 3,
+        "lp": 36,
+        "source": "https://op.gg/lol/summoners/euw/Roronoa%20Zoro-BOMBA",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/euw/SH1DENN-plwsk": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 395,
-      "source": "https://op.gg/lol/summoners/euw/SH1DENN-plwsk",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 395,
+        "source": "https://op.gg/lol/summoners/euw/SH1DENN-plwsk",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/euw/YungGoon67-ivana": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 16,
-      "source": "https://op.gg/lol/summoners/euw/YungGoon67-ivana",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 16,
+        "source": "https://op.gg/lol/summoners/euw/YungGoon67-ivana",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/euw/automat-ggg": {
-    "EUW": {
-      "tier": "Master",
-      "division": null,
-      "lp": 423,
-      "source": "https://op.gg/lol/summoners/euw/automat-ggg",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Master",
+        "division": null,
+        "lp": 423,
+        "source": "https://op.gg/lol/summoners/euw/automat-ggg",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/euw/dduboveck-EUW": {
-    "EUW": {
-      "tier": "Silver",
-      "division": 4,
-      "lp": 1,
-      "source": "https://op.gg/lol/summoners/euw/dduboveck-EUW",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Silver",
+        "division": 4,
+        "lp": 1,
+        "source": "https://op.gg/lol/summoners/euw/dduboveck-EUW",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/euw/korean+swimmer-swimm": {
-    "EUW": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 11,
-      "source": "https://op.gg/lol/summoners/euw/korean%20swimmer-swimm",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 11,
+        "source": "https://op.gg/lol/summoners/euw/korean%20swimmer-swimm",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/euw/restless+mind-TIRED": {
-    "EUW": {
-      "tier": "Diamond",
-      "division": 4,
-      "lp": 98,
-      "source": "https://op.gg/lol/summoners/euw/restless%20mind-TIRED",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Diamond",
+        "division": 4,
+        "lp": 98,
+        "source": "https://op.gg/lol/summoners/euw/restless%20mind-TIRED",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   },
   "https://www.leagueofgraphs.com/summoner/euw/simi-BJYW": {
-    "EUW": {
-      "tier": "Platinum",
-      "division": 4,
-      "lp": 40,
-      "source": "https://op.gg/lol/summoners/euw/simi-BJYW",
-      "tracker": "OP.GG"
-    }
+    "EUW": [
+      {
+        "tier": "Platinum",
+        "division": 4,
+        "lp": 40,
+        "source": "https://op.gg/lol/summoners/euw/simi-BJYW",
+        "tracker": "OP.GG",
+        "as_of": "2026-12-12T00:32:14+00:00"
+      }
+    ]
   }
 }

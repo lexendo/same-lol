@@ -59,6 +59,13 @@ def merge_peaks(snapshot, observed):
     for source, regions in observed.items():
         for region, rank in regions.items():
             recorded = snapshot.get(source, {}).get(region)
-            if recorded is None or select_peak(recorded, [rank]) is rank:
+            if isinstance(recorded, list):
+                position = next((index for index, result in enumerate(recorded)
+                                 if result.get('source') == rank.get('source')), None)
+                if position is None:
+                    recorded.append(rank)
+                elif select_peak(recorded[position], [rank]) is rank:
+                    recorded[position] = rank
+            elif recorded is None or select_peak(recorded, [rank]) is rank:
                 snapshot.setdefault(source, {})[region] = rank
     return snapshot

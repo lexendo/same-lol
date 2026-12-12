@@ -20,6 +20,8 @@ def encoded(file):
 
 
 metadata_path = Path('snapshot.json')
+if not metadata_path.exists():
+    metadata_path = Path('rank_snapshot.json')
 metadata = json.loads(metadata_path.read_text(encoding='utf-8')) if metadata_path.exists() else {}
 
 def date_label(timestamp):
@@ -29,6 +31,7 @@ def date_label(timestamp):
 
 sheet_time = date_label(metadata.get('sheet_fetched_at', '2026-12-11'))
 rank_times = {'peak': '2026-12-11', **metadata.get('rank_fetched_at', {})}
+rank_sources = metadata.get('rank_sources', {})
 
 
 def rank_status(mode):
@@ -39,8 +42,8 @@ def rank_status(mode):
         return (f'<p class="rank-status">Sezónny peak · snapshot z {date_label(rank_times["peak"])} '
                 f'a ranky pozorované cez Riot API od {date_label(start)} do {date_label(end)}</p>')
     if timestamp := rank_times.get(mode):
-        source = 'Riot Games API' if mode == 'current' else 'OP.GG'
-        return f'<p class="rank-status">{RANK_MODES[mode]} · {source} · {date_label(timestamp)}</p>'
+        source = rank_sources.get(mode, 'OP.GG')
+        return f'<p class="rank-status">{RANK_MODES[mode]} · {escape(source)} · {date_label(timestamp)}</p>'
     return ''
 
 rosters = {team['code']: render_roster(team)
@@ -263,6 +266,7 @@ page_html = f'''<!doctype html><html lang="sk"><head><meta charset="utf-8">
 <details class="help"><summary>Ako čítať poradie a ranky</summary>
 <p>Kliknutím na tím otvoríš súpisku a odkazy Multi OP.GG. Výhry a prehry sú jednotlivé hry. Pri rovnakom skóre dvoch tímov rozhoduje vyhraný vzájomný zápas. Ostatné nerozhodnuté prípady majú priebežne spoločné miesto, kým je známe rozhodnutie organizátora.</p>
 <p>Prepínač mení Solo/Duo ranky vo všetkých skupinách a súpiskách. Peak sezóny 2026 vychádza z dostupného snapshotu a pozorovaných rankov. Do priemeru započítame najlepší dostupný účet každého hráča základnej zostavy na EUW alebo EUNE. Unranked a nedostupné ranky sa vynechávajú. Každý tím s dostupným priemerom má v skupine rovnakú váhu.</p>
+{'<p>Pri niektorých účtoch je v režime peaku posledná doložená hodnota z predchádzajúceho snapshotu.</p>' if metadata.get('peak_has_prior_snapshot') else ''}
 <p>Každá divízia má 100 bodov. Od Master 0 LP pridávame skutočné LP na spoločnej škále Master+. Poradie vychádza z presnej hodnoty. Zobrazené LP priemeru zaokrúhľujeme nadol.</p>
 <a href="{groups_url}">LoL Group Stage ↗</a> · <a href="{scouting_url}">LoL Scouting ↗</a> · OP.GG · LOLPros.GG</details>
 <footer class="credits" lang="en">SAME LoL is not endorsed by Riot Games and does not reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</footer>

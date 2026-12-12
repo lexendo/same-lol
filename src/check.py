@@ -18,7 +18,7 @@ def check(page, url, width, require_current_rank=False):
     assert all_entries.count() > 0
     expect(overview.locator('[data-rank-mode="peak"]:visible')).to_have_count(0)
     if require_current_rank:
-        expect(page.locator('.rank-status:visible')).to_contain_text('Riot Games API')
+        expect(page.locator('.rank-status:visible time')).to_be_visible()
         expect(overview.locator('.entry[data-current-rank]:not([data-current-rank=""])').first).to_be_visible()
         expect(overview.locator('.entry [data-rank-mode="current"] .ranklabel:visible').first).to_be_visible()
     page.get_by_text('Sezónny peak', exact=True).click()

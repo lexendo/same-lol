@@ -19,7 +19,7 @@ from riot_ranks import read_current_ranks, riot_access_diagnostic
 SOURCE = Path(__file__).resolve().parent
 SHEET_EXPORT = ('https://docs.google.com/spreadsheets/d/'
                 '10jzrkCdAd4QWm_eB0nv8on32KIzzKeo1kA0YkS_4sjg/export?format=xlsx')
-RANK_FILES = ('ranks.json', 'current_ranks.json', 'profile_mapping.json', 'linked_accounts.json')
+RANK_FILES = ('ranks.json', 'current_ranks.json', 'rank_snapshot.json', 'profile_mapping.json', 'linked_accounts.json')
 MAX_WORKBOOK_BYTES = 10 * 1024 * 1024
 
 
@@ -47,7 +47,9 @@ def build_snapshot(output, local_workbook=None, previous_rank_url=None, require_
                 shutil.copyfile(path, stage / name)
 
         subprocess.run([sys.executable, '-X', 'utf8', SOURCE / 'parse_rosters.py'], cwd=stage, check=True)
-        snapshot = {'sheet_fetched_at': fetched_at.isoformat(timespec='seconds')}
+        rank_snapshot = stage / 'rank_snapshot.json'
+        snapshot = json.loads(rank_snapshot.read_text(encoding='utf-8')) if rank_snapshot.exists() else {}
+        snapshot['sheet_fetched_at'] = fetched_at.isoformat(timespec='seconds')
         state = load_previous(previous_rank_url)
         if riot_key:
             try:
@@ -65,7 +67,8 @@ def build_snapshot(output, local_workbook=None, previous_rank_url=None, require_
                 print(f'Riot Games API returned rank data for {len(current)} source profiles.')
         if state:
             (stage / 'current_ranks.json').write_text(json.dumps(state['current']), encoding='utf-8')
-            snapshot['rank_fetched_at'] = {'current': state['current_at']}
+            snapshot.setdefault('rank_fetched_at', {})['current'] = state['current_at']
+            snapshot.setdefault('rank_sources', {})['current'] = 'Riot Games API'
             if observed := state.get('observed'):
                 peaks = stage / 'ranks.json'
                 original = json.loads(peaks.read_text(encoding='utf-8')) if peaks.exists() else {}
