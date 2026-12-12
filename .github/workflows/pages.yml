@@ -10,7 +10,7 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: '57 * * * *'
+    - cron: '12,42 * * * *'
 
 concurrency:
   group: same-lol-pages
